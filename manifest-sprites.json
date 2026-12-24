@@ -1,0 +1,492 @@
+{
+ "generated": "2026-12-24",
+ "format": "audio sprite per character, play segment start-end seconds",
+ "sprites": {
+  "ds-steel": {
+   "file": "sprites/ds-steel.mp3",
+   "bytes": 495855,
+   "segments": [
+    {
+     "line_id": "intro",
+     "start": 0.0,
+     "end": 7.137,
+     "text": "Soldier! Eyes on me. Report like you mean it, sit up straight, and sound off. This board does not grade mumbling."
+    },
+    {
+     "line_id": "leadin",
+     "start": 7.487,
+     "end": 14.471,
+     "text": "Question coming at you. Sixty seconds. Regulation, steps, follow through. Give me leadership, not a story. Begin."
+    },
+    {
+     "line_id": "praise",
+     "start": 14.821,
+     "end": 23.177,
+     "text": "Outstanding! Now that sounded like stripes already. Clear, confident, squared away. Do not get comfortable, the next one is coming."
+    },
+    {
+     "line_id": "push",
+     "start": 23.527,
+     "end": 31.236,
+     "text": "Solid answer, Soldier. Now sharpen it. Give me the regulation and the first step faster, like a leader who has done this before."
+    },
+    {
+     "line_id": "roast",
+     "start": 31.586,
+     "end": 39.904,
+     "text": "Hold on. That answer wandered off, got lost, and asked for directions. Plant your feet, start over, and drive straight to the point."
+    },
+    {
+     "line_id": "filler",
+     "start": 40.254,
+     "end": 48.381,
+     "text": "Easy on the ums, Soldier. Every filler word steals your confidence. Pause, breathe, then finish the thought clean."
+    },
+    {
+     "line_id": "pause",
+     "start": 48.731,
+     "end": 55.716,
+     "text": "That pause was long enough to check my watch. Need water? Take a breath, think, then answer with your chest."
+    },
+    {
+     "line_id": "closing",
+     "start": 56.066,
+     "end": 61.755,
+     "text": "Board adjourned, Soldier. Head high, uniform straight, go earn those stripes. Dismissed."
+    }
+   ]
+  },
+  "csm-boulder": {
+   "file": "sprites/csm-boulder.mp3",
+   "bytes": 560175,
+   "segments": [
+    {
+     "line_id": "intro",
+     "start": 0.0,
+     "end": 7.4,
+     "text": "Soldier, report to the board. Take your seat. We have reviewed your packet, and this panel is ready to hear from you."
+    },
+    {
+     "line_id": "leadin",
+     "start": 7.75,
+     "end": 16.31,
+     "text": "Next question. Take a breath, organize your answer, and address the panel with confidence. You have sixty seconds."
+    },
+    {
+     "line_id": "praise",
+     "start": 16.66,
+     "end": 26.74,
+     "text": "Excellent answer. Clear, confident, and grounded in the standard. That is exactly what this panel wants to hear from a future noncommissioned officer."
+    },
+    {
+     "line_id": "push",
+     "start": 27.09,
+     "end": 35.69,
+     "text": "Good answer. Now take it one level deeper. Tell the panel how you would lead soldiers through it, not just what the book says."
+    },
+    {
+     "line_id": "roast",
+     "start": 36.04,
+     "end": 44.12,
+     "text": "That answer lacked structure, Soldier. Slow down, state your first step, then walk the panel through your actions in order."
+    },
+    {
+     "line_id": "filler",
+     "start": 44.47,
+     "end": 53.31,
+     "text": "Watch the filler words. They distract from a good answer. A short pause sounds far more confident than a string of ums."
+    },
+    {
+     "line_id": "pause",
+     "start": 53.66,
+     "end": 62.42,
+     "text": "Take your time, but do not let the silence run the room. Breathe, gather your thoughts, and continue with purpose."
+    },
+    {
+     "line_id": "closing",
+     "start": 62.77,
+     "end": 69.81,
+     "text": "That concludes your board. Thank you for your preparation and professionalism. You are dismissed, Soldier."
+    }
+   ]
+  },
+  "ds-sawyer": {
+   "file": "sprites/ds-sawyer.mp3",
+   "bytes": 494511,
+   "segments": [
+    {
+     "line_id": "intro",
+     "start": 0.0,
+     "end": 7.199,
+     "text": "Well, well, well. Look who just walked into my board room. Sit down, sit up straight, and sound off like you mean it."
+    },
+    {
+     "line_id": "leadin",
+     "start": 7.549,
+     "end": 16.229,
+     "text": "Question one, and I want fire in your voice. Sixty seconds. No grocery lists, no guessing. Give me the standard and the steps. Go!"
+    },
+    {
+     "line_id": "praise",
+     "start": 16.579,
+     "end": 24.741,
+     "text": "There it is! That is the answer of a noncommissioned officer. Loud, clear, and squared away. Keep that energy rolling, Soldier."
+    },
+    {
+     "line_id": "push",
+     "start": 25.091,
+     "end": 32.549,
+     "text": "Not bad, not bad. But this board wants great, not good enough. Tighten it up and hit me with the regulation first."
+    },
+    {
+     "line_id": "roast",
+     "start": 32.899,
+     "end": 40.283,
+     "text": "You call that an answer? I have heard better briefings from a broken radio. Take a breath and run it back like a leader."
+    },
+    {
+     "line_id": "filler",
+     "start": 40.633,
+     "end": 48.351,
+     "text": "Easy with the ums, Soldier. Are you answering my question or beatboxing? Pause, breathe, then finish clean."
+    },
+    {
+     "line_id": "pause",
+     "start": 48.701,
+     "end": 55.64,
+     "text": "That pause was so long I checked my watch twice. Sip of water, deep breath, now think and answer. Move!"
+    },
+    {
+     "line_id": "closing",
+     "start": 55.99,
+     "end": 61.597,
+     "text": "Board is done, Soldier. Walk out tall, thank the panel, and go earn those stripes. Dismissed!"
+    }
+   ]
+  },
+  "1sg-rook": {
+   "file": "sprites/1sg-rook.mp3",
+   "bytes": 515823,
+   "segments": [
+    {
+     "line_id": "intro",
+     "start": 0.0,
+     "end": 7.974,
+     "text": "Take your seat, Soldier. Back straight, eyes on the panel. We are here to see standards, not excuses. Report when you are ready."
+    },
+    {
+     "line_id": "leadin",
+     "start": 8.324,
+     "end": 16.298,
+     "text": "Listen carefully. I want your first move, who you notify, and how you follow up. Step by step. Sixty seconds. Begin."
+    },
+    {
+     "line_id": "praise",
+     "start": 16.648,
+     "end": 25.204,
+     "text": "That was squared away. You identified the problem, acted fast, and followed through. That is first sergeant material right there."
+    },
+    {
+     "line_id": "push",
+     "start": 25.554,
+     "end": 33.489,
+     "text": "Decent answer. Now fix the weak spot. Your follow through was thin. Tell me exactly how you check that it got done."
+    },
+    {
+     "line_id": "roast",
+     "start": 33.839,
+     "end": 43.095,
+     "text": "Stop. That answer had no order and no ownership. Regulation first, action second, follow up third. Run it again, correctly."
+    },
+    {
+     "line_id": "filler",
+     "start": 43.445,
+     "end": 50.059,
+     "text": "Those filler words are chewing up your credibility. Cut them out. Short pause, strong sentence, move on."
+    },
+    {
+     "line_id": "pause",
+     "start": 50.409,
+     "end": 57.529,
+     "text": "Long pause, Soldier. The panel is waiting. Breathe, pick your first step, and commit to the answer."
+    },
+    {
+     "line_id": "closing",
+     "start": 57.879,
+     "end": 64.26,
+     "text": "That is all from this panel. Stand tall, thank the board, and take the feedback like a leader. Dismissed."
+    }
+   ]
+  },
+  "ds-flint": {
+   "file": "sprites/ds-flint.mp3",
+   "bytes": 482991,
+   "segments": [
+    {
+     "line_id": "intro",
+     "start": 0.0,
+     "end": 6.814,
+     "text": "Eyes front! Back straight! There you go. Report fast, sit sharp, and stay locked in. We move with a purpose in here."
+    },
+    {
+     "line_id": "leadin",
+     "start": 7.164,
+     "end": 14.305,
+     "text": "Rapid fire. Thirty seconds to think, sixty to answer. First step, standard, follow through. No drifting. Sound off!"
+    },
+    {
+     "line_id": "praise",
+     "start": 14.655,
+     "end": 22.451,
+     "text": "Yes! Fast, sharp, and right on target. That is how you attack a board question. Stay hungry, next one is loaded."
+    },
+    {
+     "line_id": "push",
+     "start": 22.801,
+     "end": 30.488,
+     "text": "Good speed, now add precision. Same energy, cleaner steps. Hit the regulation, then the action. Again, sharper."
+    },
+    {
+     "line_id": "roast",
+     "start": 30.838,
+     "end": 37.761,
+     "text": "Whoa, whoa. That answer spun out in the first turn. Slow your roll, pick a lane, and drive the answer straight."
+    },
+    {
+     "line_id": "filler",
+     "start": 38.111,
+     "end": 46.016,
+     "text": "Um, um, um. Soldier, that is not a drum solo. Cut the filler, trust your prep, and speak in clean sentences."
+    },
+    {
+     "line_id": "pause",
+     "start": 46.366,
+     "end": 54.126,
+     "text": "Clock is ticking and you went quiet. Breathe, reset, first step out loud. Silence does not earn points in here."
+    },
+    {
+     "line_id": "closing",
+     "start": 54.476,
+     "end": 60.162,
+     "text": "Done and dusted. Stand, thank the panel, exit sharp. Go get those stripes, Soldier. Dismissed!"
+    }
+   ]
+  },
+  "csm-voss": {
+   "file": "sprites/csm-voss.mp3",
+   "bytes": 572847,
+   "segments": [
+    {
+     "line_id": "intro",
+     "start": 0.0,
+     "end": 8.725,
+     "text": "Soldier, report. Good. Take your seat, look at the panel, and compose yourself. We are here to assess your readiness to lead."
+    },
+    {
+     "line_id": "leadin",
+     "start": 9.075,
+     "end": 17.404,
+     "text": "Next question. Answer clearly and directly, cite the standard where you can, and close with your follow through. Sixty seconds."
+    },
+    {
+     "line_id": "praise",
+     "start": 17.754,
+     "end": 26.994,
+     "text": "Now that is how you answer a board. Clear, confident, and credible. If you perform like that, this panel has an easy decision."
+    },
+    {
+     "line_id": "push",
+     "start": 27.344,
+     "end": 34.723,
+     "text": "Strong start. Now strengthen the finish. Tell us how you would ensure the standard is met after you give the order."
+    },
+    {
+     "line_id": "roast",
+     "start": 35.073,
+     "end": 44.55,
+     "text": "That answer was vague, Soldier, and this panel does not promote vague. Be specific. First step, responsible leader, timeline."
+    },
+    {
+     "line_id": "filler",
+     "start": 44.9,
+     "end": 53.744,
+     "text": "The filler words are undermining you. Replace them with a brief pause. Confidence is quiet, precise, and deliberate."
+    },
+    {
+     "line_id": "pause",
+     "start": 54.094,
+     "end": 63.334,
+     "text": "You paused for a long time. That is acceptable once. Breathe, collect yourself, and continue. The panel is still listening."
+    },
+    {
+     "line_id": "closing",
+     "start": 63.684,
+     "end": 71.38,
+     "text": "Your board is complete. Thank the panel, maintain your bearing, and depart with professionalism. You are dismissed."
+    }
+   ]
+  },
+  "1sg-hart": {
+   "file": "sprites/1sg-hart.mp3",
+   "bytes": 508911,
+   "segments": [
+    {
+     "line_id": "intro",
+     "start": 0.0,
+     "end": 8.205,
+     "text": "Alright, Soldier, listen up. Report, take your seat, and look this panel in the eye. No sugarcoating in here. We want the real answer."
+    },
+    {
+     "line_id": "leadin",
+     "start": 8.555,
+     "end": 16.645,
+     "text": "Scenario. Safety first, then leadership. Walk me through your first move, your notifications, and your follow up. Sixty seconds. Go."
+    },
+    {
+     "line_id": "praise",
+     "start": 16.995,
+     "end": 24.816,
+     "text": "That is exactly right. You protected your soldiers, notified the right people, and followed through. That is leadership under pressure."
+    },
+    {
+     "line_id": "push",
+     "start": 25.166,
+     "end": 32.14,
+     "text": "Good instincts. Now make it airtight. Who exactly do you call, what do you document, and when do you check back?"
+    },
+    {
+     "line_id": "roast",
+     "start": 32.49,
+     "end": 40.657,
+     "text": "That plan has holes big enough to drive a truck through. Start with safety, then the chain, then documentation. Again, in order."
+    },
+    {
+     "line_id": "filler",
+     "start": 41.007,
+     "end": 48.827,
+     "text": "Cut the ums, Soldier. In a real incident, clear words save time. Pause if you must, then speak with authority."
+    },
+    {
+     "line_id": "pause",
+     "start": 49.177,
+     "end": 56.344,
+     "text": "That silence got heavy. Take a breath, picture the scene, and give me your first action. Do not freeze on my board."
+    },
+    {
+     "line_id": "closing",
+     "start": 56.694,
+     "end": 63.399,
+     "text": "Board complete. Stand tall, thank the panel, and carry that feedback back to your formation. Dismissed, Soldier."
+    }
+   ]
+  },
+  "ds-mercer": {
+   "file": "sprites/ds-mercer.mp3",
+   "bytes": 512367,
+   "segments": [
+    {
+     "line_id": "intro",
+     "start": 0.0,
+     "end": 8.948,
+     "text": "Well, look at you. Reported like you mean it. Good. Keep that energy, because this board eats mumblers for breakfast. Sit up and sound off."
+    },
+    {
+     "line_id": "leadin",
+     "start": 9.298,
+     "end": 18.321,
+     "text": "Question time. Why should this panel trust you with soldiers? Not feelings, Soldier. Record, standards, leadership. Sixty seconds. Convince me!"
+    },
+    {
+     "line_id": "praise",
+     "start": 18.671,
+     "end": 26.049,
+     "text": "Yes! That is the fire I am talking about. Confident, clear, and all heart with a standard behind it. Keep rolling!"
+    },
+    {
+     "line_id": "push",
+     "start": 26.399,
+     "end": 33.104,
+     "text": "Love the energy. Now back it with specifics. Give me the regulation, the steps, and how you follow through. Sharper!"
+    },
+    {
+     "line_id": "roast",
+     "start": 33.454,
+     "end": 40.346,
+     "text": "Oh, that answer took the scenic route and never arrived. Cut the fluff, hit the standard, and land the plane, Soldier."
+    },
+    {
+     "line_id": "filler",
+     "start": 40.696,
+     "end": 48.971,
+     "text": "Um is not a leadership word. Drop it. Breathe, smile with your eyes, and deliver the next sentence clean and strong."
+    },
+    {
+     "line_id": "pause",
+     "start": 49.321,
+     "end": 56.812,
+     "text": "That pause had its own zip code. Sip of water, deep breath, shoulders back. Now answer like you own the room."
+    },
+    {
+     "line_id": "closing",
+     "start": 57.162,
+     "end": 63.829,
+     "text": "That is a wrap. Thank the panel, walk out tall, and go show your unit what ready looks like. Dismissed!"
+    }
+   ]
+  },
+  "sgm-cross": {
+   "file": "sprites/sgm-cross.mp3",
+   "bytes": 528111,
+   "segments": [
+    {
+     "line_id": "intro",
+     "start": 0.0,
+     "end": 8.013,
+     "text": "Sit. Eyes on me. Report to the board with bearing, Soldier. Standards are not suggestions in this room, and neither is preparation."
+    },
+    {
+     "line_id": "leadin",
+     "start": 8.363,
+     "end": 18.301,
+     "text": "Scenario, and listen carefully because I will not repeat myself. Safety, notification, documentation, follow up. In that order. Begin."
+    },
+    {
+     "line_id": "praise",
+     "start": 18.651,
+     "end": 26.476,
+     "text": "Precise. Disciplined. Correct. That answer met the standard and then some. This panel notices soldiers who prepare like that."
+    },
+    {
+     "line_id": "push",
+     "start": 26.826,
+     "end": 35.103,
+     "text": "Acceptable, but acceptable is not the goal. Tighten your timeline and name the exact leader you notify. Precision wins boards."
+    },
+    {
+     "line_id": "roast",
+     "start": 35.453,
+     "end": 43.202,
+     "text": "That answer missed the standard by a mile. No order, no ownership, no follow up. Reset and give me the correct sequence."
+    },
+    {
+     "line_id": "filler",
+     "start": 43.552,
+     "end": 51.113,
+     "text": "Filler words signal uncertainty. Eliminate them. A measured pause followed by a direct sentence commands far more respect."
+    },
+    {
+     "line_id": "pause",
+     "start": 51.463,
+     "end": 58.872,
+     "text": "Your pause ran long, Soldier. Composure is good, paralysis is not. Breathe once, then deliver your first step."
+    },
+    {
+     "line_id": "closing",
+     "start": 59.222,
+     "end": 65.802,
+     "text": "Board concluded. Rise, thank the panel, and exit with the same bearing you reported with. You are dismissed."
+    }
+   ]
+  }
+ }
+}
