@@ -1,0 +1,1626 @@
+{
+ "generated": "2026-12-24",
+ "count": 180,
+ "questions": {
+  "lead-001": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 0.0,
+   "end": 2.108,
+   "category": "Leadership",
+   "question": "What is Army leadership?"
+  },
+  "lead-010": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 2.458,
+   "end": 6.776,
+   "category": "Leadership",
+   "question": "What are the three counseling approaches, and when do you use each?"
+  },
+  "lead-019": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 7.126,
+   "end": 11.101,
+   "category": "Leadership",
+   "question": "What is resilience, and how do you build it in your soldiers?"
+  },
+  "cust-008": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 11.451,
+   "end": 16.721,
+   "category": "Customs & Courtesies",
+   "question": "What is your conduct during the national anthem indoors and outdoors?"
+  },
+  "cust-017": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 17.071,
+   "end": 22.456,
+   "category": "Customs & Courtesies",
+   "question": "What courtesies apply when an officer is a passenger in a military vehicle you are driving?"
+  },
+  "ucmj-006": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 22.806,
+   "end": 28.533,
+   "category": "Military Justice",
+   "question": "What is Article 31 and why is it important for an NCO questioning a soldier?"
+  },
+  "ucmj-015": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 28.883,
+   "end": 33.277,
+   "category": "Military Justice",
+   "question": "What is the purpose of military justice \u2014 punishment or discipline?"
+  },
+  "drill-004": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 33.627,
+   "end": 39.012,
+   "category": "Drill & Ceremony",
+   "question": "What are the two parts of a drill command, and what does each part do?"
+  },
+  "drill-013": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 39.362,
+   "end": 42.689,
+   "category": "Drill & Ceremony",
+   "question": "What are the qualities of a good command voice?"
+  },
+  "land-002": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 43.039,
+   "end": 48.5,
+   "category": "Land Navigation",
+   "question": "What is a contour line, and what does the spacing between contour lines tell you?"
+  },
+  "land-011": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 48.85,
+   "end": 53.016,
+   "category": "Land Navigation",
+   "question": "What is pace count, and how do you establish and use yours?"
+  },
+  "land-020": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 53.366,
+   "end": 59.169,
+   "category": "Land Navigation",
+   "question": "Why should a leader still train map and compass skills when GPS is available?"
+  },
+  "wpn-009": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 59.519,
+   "end": 62.999,
+   "category": "Weapons",
+   "question": "What is a stoppage, and what is a malfunction?"
+  },
+  "wpn-018": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 63.349,
+   "end": 70.181,
+   "category": "Weapons",
+   "question": "On the range, a Soldier's weapon stops firing. Walk me through your actions as the firer and as the coach."
+  },
+  "aid-007": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 70.531,
+   "end": 75.725,
+   "category": "First Aid",
+   "question": "How do you open and protect the airway of an unconscious casualty who is breathing?"
+  },
+  "aid-016": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 76.075,
+   "end": 79.479,
+   "category": "First Aid",
+   "question": "How do you treat an open fracture?"
+  },
+  "prog-005": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 79.829,
+   "end": 83.88,
+   "category": "Army Programs",
+   "question": "What is the difference between SHARP and Equal Opportunity?"
+  },
+  "prog-014": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 84.23,
+   "end": 87.634,
+   "category": "Army Programs",
+   "question": "What is the BOSS program and who does it serve?"
+  },
+  "sit-003": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 87.984,
+   "end": 92.302,
+   "category": "Situational Questions",
+   "question": "A Soldier disrespects you in front of the formation. How do you respond?"
+  },
+  "sit-012": {
+   "character": "DS Steel",
+   "character_slug": "ds-steel",
+   "sprite": "q-ds-steel.mp3",
+   "start": 92.652,
+   "end": 99.522,
+   "category": "Situational Questions",
+   "question": "A motivated Soldier fails the fitness test and is struggling with height and weight. How do you lead them?"
+  },
+  "lead-002": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 0.0,
+   "end": 5.4,
+   "category": "Leadership",
+   "question": "What are the Army Values, and which one is most important to you and why?"
+  },
+  "lead-011": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 5.75,
+   "end": 11.39,
+   "category": "Leadership",
+   "question": "What is counterproductive leadership, and how do you guard against it in yourself?"
+  },
+  "lead-020": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 11.74,
+   "end": 19.66,
+   "category": "Leadership",
+   "question": "Why do you want to be a Sergeant / Staff Sergeant, and what will you do differently at the next rank?"
+  },
+  "cust-009": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 20.01,
+   "end": 25.69,
+   "category": "Customs & Courtesies",
+   "question": "You are walking with a senior officer. Where do you walk, and why?"
+  },
+  "cust-018": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 26.04,
+   "end": 33.28,
+   "category": "Customs & Courtesies",
+   "question": "What is the proper way to address a letter or email to a senior leader, and why does it matter?"
+  },
+  "ucmj-007": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 33.63,
+   "end": 39.23,
+   "category": "Military Justice",
+   "question": "What is the difference between Article 86 and Article 87?"
+  },
+  "ucmj-016": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 39.58,
+   "end": 44.58,
+   "category": "Military Justice",
+   "question": "What is fraternization and why is it prohibited?"
+  },
+  "drill-005": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 44.93,
+   "end": 48.53,
+   "category": "Drill & Ceremony",
+   "question": "What is a combined command? Give an example."
+  },
+  "drill-014": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 48.88,
+   "end": 54.08,
+   "category": "Drill & Ceremony",
+   "question": "What is the difference between a directive and a supplementary command?"
+  },
+  "land-003": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 54.43,
+   "end": 57.87,
+   "category": "Land Navigation",
+   "question": "Name the five major terrain features."
+  },
+  "land-012": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 58.22,
+   "end": 64.02,
+   "category": "Land Navigation",
+   "question": "What is dead reckoning, and what are its strengths and limits?"
+  },
+  "wpn-001": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 64.37,
+   "end": 67.45,
+   "category": "Weapons",
+   "question": "What are the four weapons safety rules?"
+  },
+  "wpn-010": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 67.8,
+   "end": 71.16,
+   "category": "Weapons",
+   "question": "What are the eight steps in the cycle of function?"
+  },
+  "wpn-019": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 71.51,
+   "end": 77.79,
+   "category": "Weapons",
+   "question": "What is the difference between cover and concealment, and why does it matter to a shooter?"
+  },
+  "aid-008": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 78.14,
+   "end": 82.26,
+   "category": "First Aid",
+   "question": "How do you treat an open chest wound?"
+  },
+  "aid-017": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 82.61,
+   "end": 85.49,
+   "category": "First Aid",
+   "question": "How do you treat a thermal burn?"
+  },
+  "prog-006": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 85.84,
+   "end": 90.68,
+   "category": "Army Programs",
+   "question": "What is Army Emergency Relief and how does it help Soldiers?"
+  },
+  "prog-015": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 91.03,
+   "end": 94.91,
+   "category": "Army Programs",
+   "question": "What is the purpose of the Army sponsorship program?"
+  },
+  "sit-004": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 95.26,
+   "end": 101.86,
+   "category": "Situational Questions",
+   "question": "During inventory, your Soldier cannot account for a sensitive item. What do you do?"
+  },
+  "sit-013": {
+   "character": "CSM Boulder",
+   "character_slug": "csm-boulder",
+   "sprite": "q-csm-boulder.mp3",
+   "start": 102.21,
+   "end": 108.13,
+   "category": "Situational Questions",
+   "question": "A new private is withdrawn, homesick, and eating alone every day. What do you do?"
+  },
+  "lead-003": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 0.0,
+   "end": 4.866,
+   "category": "Leadership",
+   "question": "What are the three leader attributes and the three core leader competencies?"
+  },
+  "lead-012": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 5.216,
+   "end": 10.748,
+   "category": "Leadership",
+   "question": "Your best soldier starts showing up late and their performance drops. What do you do?"
+  },
+  "cust-001": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 11.098,
+   "end": 14.408,
+   "category": "Customs & Courtesies",
+   "question": "What is the difference between customs and courtesies?"
+  },
+  "cust-010": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 14.758,
+   "end": 18.142,
+   "category": "Customs & Courtesies",
+   "question": "When are salutes not required or not appropriate?"
+  },
+  "cust-019": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 18.492,
+   "end": 23.098,
+   "category": "Customs & Courtesies",
+   "question": "What does it mean that military courtesy is mutual, not one-way?"
+  },
+  "ucmj-008": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 23.448,
+   "end": 27.943,
+   "category": "Military Justice",
+   "question": "Explain Articles 89, 90, and 91."
+  },
+  "ucmj-017": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 28.293,
+   "end": 34.27,
+   "category": "Military Justice",
+   "question": "Your soldier tests positive on a urinalysis. What do you do, and what do you not do?"
+  },
+  "drill-006": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 34.62,
+   "end": 37.856,
+   "category": "Drill & Ceremony",
+   "question": "How do you execute facing movements at the halt?"
+  },
+  "drill-015": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 38.206,
+   "end": 42.553,
+   "category": "Drill & Ceremony",
+   "question": "How do you march to the rear, and when would a leader use it?"
+  },
+  "land-004": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 42.903,
+   "end": 47.991,
+   "category": "Land Navigation",
+   "question": "How do you read a six-digit grid coordinate, and how precise is it?"
+  },
+  "land-013": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 48.341,
+   "end": 52.762,
+   "category": "Land Navigation",
+   "question": "What is terrain association, and how do you use it on a route?"
+  },
+  "wpn-002": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 53.112,
+   "end": 57.755,
+   "category": "Weapons",
+   "question": "What is the first thing you do when you pick up or are handed a weapon?"
+  },
+  "wpn-011": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 58.105,
+   "end": 61.971,
+   "category": "Weapons",
+   "question": "Describe the M4 carbine in general terms."
+  },
+  "wpn-020": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 62.321,
+   "end": 68.186,
+   "category": "Weapons",
+   "question": "How do you coach a Soldier whose shots keep grouping low and to one side?"
+  },
+  "aid-009": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 68.536,
+   "end": 71.55,
+   "category": "First Aid",
+   "question": "What are the signs and symptoms of shock?"
+  },
+  "aid-018": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 71.9,
+   "end": 76.506,
+   "category": "First Aid",
+   "question": "What do you do for an impaled object or a serious eye injury?"
+  },
+  "prog-007": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 76.856,
+   "end": 80.685,
+   "category": "Army Programs",
+   "question": "What is Army Community Service and what does it provide?"
+  },
+  "prog-016": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 81.035,
+   "end": 85.345,
+   "category": "Army Programs",
+   "question": "What are a sponsor's key duties for an incoming Soldier?"
+  },
+  "sit-005": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 85.695,
+   "end": 91.116,
+   "category": "Situational Questions",
+   "question": "A Soldier texts you at night saying they do not want to live anymore. What do you do?"
+  },
+  "sit-014": {
+   "character": "DS Sawyer",
+   "character_slug": "ds-sawyer",
+   "sprite": "q-ds-sawyer.mp3",
+   "start": 91.466,
+   "end": 97.517,
+   "category": "Situational Questions",
+   "question": "Two roommates in your squad constantly fight over cleanliness and guests. How do you handle it?"
+  },
+  "lead-004": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 0.0,
+   "end": 4.828,
+   "category": "Leadership",
+   "question": "What does 'be, know, do' mean to you as an NCO?"
+  },
+  "lead-013": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 5.178,
+   "end": 9.385,
+   "category": "Leadership",
+   "question": "What is the difference between coaching, counseling, and mentoring?"
+  },
+  "cust-002": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 9.735,
+   "end": 13.204,
+   "category": "Customs & Courtesies",
+   "question": "Who do you salute, and who initiates the salute?"
+  },
+  "cust-011": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 13.554,
+   "end": 17.023,
+   "category": "Customs & Courtesies",
+   "question": "How does a formation render honors to an officer?"
+  },
+  "cust-020": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 17.373,
+   "end": 24.531,
+   "category": "Customs & Courtesies",
+   "question": "You are in civilian clothes on post and an officer in uniform approaches. Do you salute?"
+  },
+  "ucmj-009": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 24.881,
+   "end": 27.613,
+   "category": "Military Justice",
+   "question": "What does Article 92 cover?"
+  },
+  "ucmj-018": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 27.963,
+   "end": 33.762,
+   "category": "Military Justice",
+   "question": "What is the difference between administrative action and UCMJ action?"
+  },
+  "drill-007": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 34.112,
+   "end": 36.416,
+   "category": "Drill & Ceremony",
+   "question": "Describe the hand salute."
+  },
+  "drill-016": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 36.766,
+   "end": 41.594,
+   "category": "Drill & Ceremony",
+   "question": "What is eyes right, and how is it executed while marching?"
+  },
+  "land-005": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 41.944,
+   "end": 45.219,
+   "category": "Land Navigation",
+   "question": "What is an azimuth, and how is it measured?"
+  },
+  "land-014": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 45.569,
+   "end": 48.649,
+   "category": "Land Navigation",
+   "question": "How do you orient a map with a compass?"
+  },
+  "wpn-003": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 48.999,
+   "end": 52.119,
+   "category": "Weapons",
+   "question": "What are the four fundamentals of marksmanship?"
+  },
+  "wpn-012": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 52.469,
+   "end": 58.113,
+   "category": "Weapons",
+   "question": "What is zeroing, and why must it come before qualification?"
+  },
+  "aid-001": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 58.463,
+   "end": 63.757,
+   "category": "First Aid",
+   "question": "What does the acronym MARCH stand for in tactical combat casualty care?"
+  },
+  "aid-010": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 64.107,
+   "end": 67.188,
+   "category": "First Aid",
+   "question": "How do you treat a casualty for shock?"
+  },
+  "aid-019": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 67.538,
+   "end": 74.502,
+   "category": "First Aid",
+   "question": "What is the purpose of a 9-line MEDEVAC request and what are the evacuation precedence categories?"
+  },
+  "prog-008": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 74.852,
+   "end": 80.263,
+   "category": "Army Programs",
+   "question": "How can ACS financial readiness help a Soldier in debt?"
+  },
+  "prog-017": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 80.613,
+   "end": 85.052,
+   "category": "Army Programs",
+   "question": "What is a leader's role in a Soldier's reenlistment decision?"
+  },
+  "sit-006": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 85.402,
+   "end": 92.6,
+   "category": "Situational Questions",
+   "question": "You hear a rumor that a sergeant in your unit is in a relationship with a private in their squad. What do you do?"
+  },
+  "sit-015": {
+   "character": "1SG Rook",
+   "character_slug": "1sg-rook",
+   "sprite": "q-1sg-rook.mp3",
+   "start": 92.95,
+   "end": 99.758,
+   "category": "Situational Questions",
+   "question": "Soldiers are gossiping that a teammate uses drugs, but you have seen no evidence. What do you do?"
+  },
+  "lead-005": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 0.0,
+   "end": 2.669,
+   "category": "Leadership",
+   "question": "How do you build trust with your soldiers?"
+  },
+  "lead-014": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 3.019,
+   "end": 6.705,
+   "category": "Leadership",
+   "question": "How do you develop your subordinates for greater responsibility?"
+  },
+  "cust-003": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 7.055,
+   "end": 9.688,
+   "category": "Customs & Courtesies",
+   "question": "When do you salute indoors?"
+  },
+  "cust-012": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 10.038,
+   "end": 16.343,
+   "category": "Customs & Courtesies",
+   "question": "What is the chain of command, and how is the NCO support channel different?"
+  },
+  "ucmj-001": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 16.693,
+   "end": 22.234,
+   "category": "Military Justice",
+   "question": "What is the UCMJ and why does the military have its own justice system?"
+  },
+  "ucmj-010": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 22.584,
+   "end": 27.398,
+   "category": "Military Justice",
+   "question": "What is a lawful order, and must a soldier obey an unlawful order?"
+  },
+  "ucmj-019": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 27.748,
+   "end": 32.635,
+   "category": "Military Justice",
+   "question": "What should an NCO do if they witness a crime or serious misconduct?"
+  },
+  "drill-008": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 32.985,
+   "end": 37.108,
+   "category": "Drill & Ceremony",
+   "question": "What is the length and cadence of the basic marching step?"
+  },
+  "drill-017": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 37.458,
+   "end": 40.381,
+   "category": "Drill & Ceremony",
+   "question": "What is a review, and what is its purpose?"
+  },
+  "land-006": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 40.731,
+   "end": 43.618,
+   "category": "Land Navigation",
+   "question": "How do you determine a back azimuth?"
+  },
+  "land-015": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 43.968,
+   "end": 48.636,
+   "category": "Land Navigation",
+   "question": "What marginal information do you check before using a map, and why?"
+  },
+  "wpn-004": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 48.986,
+   "end": 53.4,
+   "category": "Weapons",
+   "question": "What is natural point of aim, and how do you check it?"
+  },
+  "wpn-013": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 53.75,
+   "end": 58.71,
+   "category": "Weapons",
+   "question": "What is the purpose of shot grouping, and what does a large group tell a coach?"
+  },
+  "aid-002": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 59.06,
+   "end": 63.292,
+   "category": "First Aid",
+   "question": "What are the three phases of tactical combat casualty care?"
+  },
+  "aid-011": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 63.642,
+   "end": 67.729,
+   "category": "First Aid",
+   "question": "What is the difference between heat exhaustion and heat stroke?"
+  },
+  "aid-020": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 68.079,
+   "end": 74.457,
+   "category": "First Aid",
+   "question": "Why is reassessment and casualty documentation important after initial treatment?"
+  },
+  "prog-009": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 74.807,
+   "end": 78.821,
+   "category": "Army Programs",
+   "question": "What is the purpose of the Army substance abuse program?"
+  },
+  "prog-018": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 79.171,
+   "end": 83.767,
+   "category": "Army Programs",
+   "question": "What factors can affect a Soldier's eligibility to reenlist?"
+  },
+  "sit-007": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 84.117,
+   "end": 89.258,
+   "category": "Situational Questions",
+   "question": "You see Soldiers skipping a safety step during training to save time. What do you do?"
+  },
+  "sit-016": {
+   "character": "DS Flint",
+   "character_slug": "ds-flint",
+   "sprite": "q-ds-flint.mp3",
+   "start": 89.608,
+   "end": 95.331,
+   "category": "Situational Questions",
+   "question": "A Soldier is injured during physical training. Walk the board through your actions."
+  },
+  "lead-006": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 0.0,
+   "end": 5.517,
+   "category": "Leadership",
+   "question": "What is the difference between direct, organizational, and strategic leadership?"
+  },
+  "lead-015": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 5.867,
+   "end": 11.582,
+   "category": "Leadership",
+   "question": "What does leading by example mean, and why does it matter more than rank?"
+  },
+  "cust-004": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 11.932,
+   "end": 16.856,
+   "category": "Customs & Courtesies",
+   "question": "How do you properly report to a promotion board?"
+  },
+  "cust-013": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 17.206,
+   "end": 21.337,
+   "category": "Customs & Courtesies",
+   "question": "Why do we salute the flag and render honors to the colors?"
+  },
+  "ucmj-002": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 21.687,
+   "end": 24.947,
+   "category": "Military Justice",
+   "question": "Who is subject to the UCMJ?"
+  },
+  "ucmj-011": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 25.297,
+   "end": 30.537,
+   "category": "Military Justice",
+   "question": "What is Article 93 and why does it matter for NCOs?"
+  },
+  "ucmj-020": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 30.887,
+   "end": 39.136,
+   "category": "Military Justice",
+   "question": "Why is it important that NCOs enforce standards fairly and consistently under military justice?"
+  },
+  "drill-009": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 39.486,
+   "end": 44.132,
+   "category": "Drill & Ceremony",
+   "question": "What is the difference between quick time, double time, and half step?"
+  },
+  "drill-018": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 44.482,
+   "end": 50.356,
+   "category": "Drill & Ceremony",
+   "question": "What actions do you take when the national colors pass by outdoors in uniform?"
+  },
+  "land-007": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 50.706,
+   "end": 55.59,
+   "category": "Land Navigation",
+   "question": "What are the three norths, and where do you find their relationship on the map?"
+  },
+  "land-016": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 55.94,
+   "end": 62.288,
+   "category": "Land Navigation",
+   "question": "What does map scale tell you, and how do you measure ground distance on a map?"
+  },
+  "wpn-005": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 62.638,
+   "end": 67.245,
+   "category": "Weapons",
+   "question": "What is the difference between sight alignment and sight picture?"
+  },
+  "wpn-014": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 67.595,
+   "end": 73.072,
+   "category": "Weapons",
+   "question": "Which firing position is the most stable, and what makes a position steady?"
+  },
+  "aid-003": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 73.422,
+   "end": 76.761,
+   "category": "First Aid",
+   "question": "How do you recognize life-threatening bleeding?"
+  },
+  "aid-012": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 77.111,
+   "end": 80.292,
+   "category": "First Aid",
+   "question": "How do you treat suspected heat stroke?"
+  },
+  "prog-001": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 80.642,
+   "end": 84.06,
+   "category": "Army Programs",
+   "question": "What is the purpose of the SHARP program?"
+  },
+  "prog-010": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 84.41,
+   "end": 88.858,
+   "category": "Army Programs",
+   "question": "You suspect a Soldier has an alcohol problem. What do you do?"
+  },
+  "prog-019": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 89.208,
+   "end": 94.092,
+   "category": "Army Programs",
+   "question": "What is the difference between ACS and Army Emergency Relief?"
+  },
+  "sit-008": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 94.442,
+   "end": 104.315,
+   "category": "Situational Questions",
+   "question": "Your Soldier posts a photo from training on social media that may show sensitive equipment and location details. What do you do?"
+  },
+  "sit-017": {
+   "character": "CSM Voss",
+   "character_slug": "csm-voss",
+   "sprite": "q-csm-voss.mp3",
+   "start": 104.665,
+   "end": 110.737,
+   "category": "Situational Questions",
+   "question": "A good Soldier tells you they want to get out of the Army and stop trying. How do you respond?"
+  },
+  "lead-007": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 0.0,
+   "end": 4.551,
+   "category": "Leadership",
+   "question": "What is mission command, and what is your role in it as an NCO?"
+  },
+  "lead-016": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 4.901,
+   "end": 9.914,
+   "category": "Leadership",
+   "question": "What is emotional intelligence and why does a leader need it?"
+  },
+  "cust-005": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 10.264,
+   "end": 14.739,
+   "category": "Customs & Courtesies",
+   "question": "How do you address officers, warrant officers, and senior NCOs?"
+  },
+  "cust-014": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 15.089,
+   "end": 19.063,
+   "category": "Customs & Courtesies",
+   "question": "What is Taps, and what is your conduct when it is played?"
+  },
+  "ucmj-003": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 19.413,
+   "end": 22.965,
+   "category": "Military Justice",
+   "question": "What is nonjudicial punishment under Article 15?"
+  },
+  "ucmj-012": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 23.315,
+   "end": 27.904,
+   "category": "Military Justice",
+   "question": "What is the difference between corrective training and punishment?"
+  },
+  "drill-001": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 28.254,
+   "end": 30.575,
+   "category": "Drill & Ceremony",
+   "question": "What is the purpose of drill?"
+  },
+  "drill-010": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 30.925,
+   "end": 35.592,
+   "category": "Drill & Ceremony",
+   "question": "How is the command to halt given while marching, and when is it executed?"
+  },
+  "drill-019": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 35.942,
+   "end": 41.109,
+   "category": "Drill & Ceremony",
+   "question": "You are marching a squad and they fall out of step. As the leader, what do you do?"
+  },
+  "land-008": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 41.459,
+   "end": 46.471,
+   "category": "Land Navigation",
+   "question": "How do you convert a grid azimuth to a magnetic azimuth?"
+  },
+  "land-017": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 46.821,
+   "end": 54.219,
+   "category": "Land Navigation",
+   "question": "How can you tell a valley from a ridge using contour lines, and what do V-shaped contours pointing uphill indicate?"
+  },
+  "wpn-006": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 54.569,
+   "end": 58.813,
+   "category": "Weapons",
+   "question": "How do breath control and trigger squeeze work together on a shot?"
+  },
+  "wpn-015": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 59.163,
+   "end": 62.522,
+   "category": "Weapons",
+   "question": "What is a functions check, and when is it performed?"
+  },
+  "aid-004": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 62.872,
+   "end": 66.885,
+   "category": "First Aid",
+   "question": "Where do you place a tourniquet and how tight should it be?"
+  },
+  "aid-013": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 67.235,
+   "end": 70.401,
+   "category": "First Aid",
+   "question": "How do you recognize and treat frostbite?"
+  },
+  "prog-002": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 70.751,
+   "end": 75.803,
+   "category": "Army Programs",
+   "question": "A Soldier tells you they were sexually assaulted. What are your actions as a leader?"
+  },
+  "prog-011": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 76.153,
+   "end": 79.473,
+   "category": "Army Programs",
+   "question": "What does ACE stand for in suicide prevention?"
+  },
+  "prog-020": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 79.823,
+   "end": 86.99,
+   "category": "Army Programs",
+   "question": "Why is it important for an NCO to know Army support programs, and what are the limits of your role?"
+  },
+  "sit-009": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 87.34,
+   "end": 93.199,
+   "category": "Situational Questions",
+   "question": "A Soldier tells you they cannot pay rent and their car is about to be repossessed. How do you help?"
+  },
+  "sit-018": {
+   "character": "1SG Hart",
+   "character_slug": "1sg-hart",
+   "sprite": "q-1sg-hart.mp3",
+   "start": 93.549,
+   "end": 98.062,
+   "category": "Situational Questions",
+   "question": "A Soldier accuses you of favoritism in assigning duties. How do you handle it?"
+  },
+  "lead-008": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 0.0,
+   "end": 4.238,
+   "category": "Leadership",
+   "question": "What are the three types of developmental counseling?"
+  },
+  "lead-017": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 4.588,
+   "end": 9.2,
+   "category": "Leadership",
+   "question": "How do you create a positive command climate in your squad or section?"
+  },
+  "cust-006": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 9.549,
+   "end": 13.6,
+   "category": "Customs & Courtesies",
+   "question": "An officer enters the room while soldiers are working. What happens?"
+  },
+  "cust-015": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 13.95,
+   "end": 20.581,
+   "category": "Customs & Courtesies",
+   "question": "A junior soldier fails to salute an officer and says they didn't see them. How do you handle it as an NCO?"
+  },
+  "ucmj-004": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 20.931,
+   "end": 25.804,
+   "category": "Military Justice",
+   "question": "What rights does a soldier have when offered Article 15?"
+  },
+  "ucmj-013": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 26.154,
+   "end": 31.775,
+   "category": "Military Justice",
+   "question": "A soldier is apprehended by military police on post. What is your role as their NCO?"
+  },
+  "drill-002": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 32.125,
+   "end": 34.793,
+   "category": "Drill & Ceremony",
+   "question": "Describe the position of attention."
+  },
+  "drill-011": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 35.143,
+   "end": 40.091,
+   "category": "Drill & Ceremony",
+   "question": "What do interval, distance, rank, file, and flank mean in drill?"
+  },
+  "drill-020": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 40.441,
+   "end": 45.015,
+   "category": "Drill & Ceremony",
+   "question": "Why do ceremonies matter to a unit, beyond looking sharp?"
+  },
+  "land-009": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 45.365,
+   "end": 48.519,
+   "category": "Land Navigation",
+   "question": "What is intersection, and when do you use it?"
+  },
+  "land-018": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 48.869,
+   "end": 52.434,
+   "category": "Land Navigation",
+   "question": "What are the minor and supplementary terrain features?"
+  },
+  "wpn-007": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 52.784,
+   "end": 57.396,
+   "category": "Weapons",
+   "question": "What is SPORTS, and what does each letter mean?"
+  },
+  "wpn-016": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 57.746,
+   "end": 64.152,
+   "category": "Weapons",
+   "question": "What does PMCS mean for a Soldier's individual weapon, and what do you check?"
+  },
+  "aid-005": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 64.502,
+   "end": 68.964,
+   "category": "First Aid",
+   "question": "What do you do if bleeding continues after applying one tourniquet?"
+  },
+  "aid-014": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 69.314,
+   "end": 73.178,
+   "category": "First Aid",
+   "question": "What are the signs of hypothermia and how do you treat it?"
+  },
+  "prog-003": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 73.528,
+   "end": 77.504,
+   "category": "Army Programs",
+   "question": "What is the purpose of the Army Equal Opportunity program?"
+  },
+  "prog-012": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 77.854,
+   "end": 84.185,
+   "category": "Army Programs",
+   "question": "What warning signs might indicate a Soldier is at risk of suicide, and what is your responsibility?"
+  },
+  "sit-001": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 84.535,
+   "end": 89.782,
+   "category": "Situational Questions",
+   "question": "One of your Soldiers has been late to formation three times in two weeks. What do you do?"
+  },
+  "sit-010": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 90.132,
+   "end": 97.361,
+   "category": "Situational Questions",
+   "question": "You are called because two of your Soldiers are in a loud argument in the barracks and one has been drinking. What do you do?"
+  },
+  "sit-019": {
+   "character": "DS Mercer",
+   "character_slug": "ds-mercer",
+   "sprite": "q-ds-mercer.mp3",
+   "start": 97.711,
+   "end": 104.042,
+   "category": "Situational Questions",
+   "question": "You are pressured to sign off maintenance as complete when the work was not actually done. What do you do?"
+  },
+  "lead-009": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 0.0,
+   "end": 3.825,
+   "category": "Leadership",
+   "question": "Walk the board through how you conduct a counseling session."
+  },
+  "lead-018": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 4.175,
+   "end": 9.207,
+   "category": "Leadership",
+   "question": "You receive an order you believe is wrong or will not work. What do you do?"
+  },
+  "cust-007": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 9.557,
+   "end": 13.834,
+   "category": "Customs & Courtesies",
+   "question": "What do you do during reveille and retreat outdoors in uniform?"
+  },
+  "cust-016": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 14.184,
+   "end": 18.801,
+   "category": "Customs & Courtesies",
+   "question": "How do you introduce people properly in a military setting?"
+  },
+  "ucmj-005": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 19.151,
+   "end": 21.882,
+   "category": "Military Justice",
+   "question": "What are the three types of courts-martial?"
+  },
+  "ucmj-014": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 22.232,
+   "end": 26.132,
+   "category": "Military Justice",
+   "question": "What is a flag, and how does it affect a soldier?"
+  },
+  "drill-003": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 26.482,
+   "end": 30.344,
+   "category": "Drill & Ceremony",
+   "question": "What are the rest positions at the halt, and how do they differ?"
+  },
+  "drill-012": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 30.694,
+   "end": 36.179,
+   "category": "Drill & Ceremony",
+   "question": "What is cover, and what is alignment in a formation?"
+  },
+  "land-001": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 36.529,
+   "end": 41.033,
+   "category": "Land Navigation",
+   "question": "What do the colors on a military topographic map represent?"
+  },
+  "land-010": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 41.383,
+   "end": 46.0,
+   "category": "Land Navigation",
+   "question": "What is resection, and how is it different from intersection?"
+  },
+  "land-019": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 46.35,
+   "end": 51.873,
+   "category": "Land Navigation",
+   "question": "You are moving at night with no GPS and lose your exact location. What do you do?"
+  },
+  "wpn-008": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 52.223,
+   "end": 57.859,
+   "category": "Weapons",
+   "question": "What is the difference between immediate action and remedial action?"
+  },
+  "wpn-017": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 58.209,
+   "end": 63.279,
+   "category": "Weapons",
+   "question": "Why is lubrication important, and what happens with too much or too little?"
+  },
+  "aid-006": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 63.629,
+   "end": 69.529,
+   "category": "First Aid",
+   "question": "How do you control bleeding where a tourniquet cannot be used, such as the groin or armpit?"
+  },
+  "aid-015": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 69.879,
+   "end": 72.949,
+   "category": "First Aid",
+   "question": "What are the principles of splinting a fracture?"
+  },
+  "prog-004": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 73.299,
+   "end": 78.633,
+   "category": "Army Programs",
+   "question": "A Soldier brings you an equal opportunity concern. How do you handle it?"
+  },
+  "prog-013": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 78.983,
+   "end": 83.487,
+   "category": "Army Programs",
+   "question": "What is Master Resilience Training and why does the Army teach it?"
+  },
+  "sit-002": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 83.837,
+   "end": 88.303,
+   "category": "Situational Questions",
+   "question": "You smell alcohol on a Soldier at morning formation. What are your actions?"
+  },
+  "sit-011": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 88.653,
+   "end": 95.043,
+   "category": "Situational Questions",
+   "question": "Your Soldier calls you from jail after being arrested for DUI off post. What are your actions?"
+  },
+  "sit-020": {
+   "character": "SGM Cross",
+   "character_slug": "sgm-cross",
+   "sprite": "q-sgm-cross.mp3",
+   "start": 95.393,
+   "end": 101.256,
+   "category": "Situational Questions",
+   "question": "Rumors are spreading in your squad about a SHARP report involving a teammate. What do you do?"
+  }
+ }
+}
