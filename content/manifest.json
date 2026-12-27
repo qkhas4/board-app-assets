@@ -1,0 +1,18 @@
+{
+  "contentVersion": 1,
+  "generatedAt": "2026-12-27T03:06:12.264Z",
+  "files": {
+    "questions.json": {
+      "sha256": "d68d8a48d9c739ceeefd22161f05f8675f0ce59c389a376f789ff2a86d1772de0"
+    },
+    "lessons.json": {
+      "sha256": "c677cb9581ecddbdae7514c6002e61b83bd7cbc1ff13ee69c174e3facfff2875"
+    },
+    "decks.json": {
+      "sha256": "db800a559590402491ba0e790eb36e2d61684dc51a47907573871a3280706dd3"
+    },
+    "lines.json": {
+      "sha256": "883fda7d8cf0b926215119ccaab5a7fc67bb1b26434fcca8ea80da9d73baee29"
+    }
+  }
+}
