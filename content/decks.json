@@ -1,0 +1,92 @@
+[
+  {
+    "id": "leadership",
+    "title": "Leadership",
+    "shortTitle": "Leadership",
+    "description": "Values, creeds, counseling, character attributes, and competencies.",
+    "regulation": "ADP 6-22 · ATP 6-22.1",
+    "isFree": true,
+    "iconName": "Users",
+    "accentTint": "olive"
+  },
+  {
+    "id": "drill-ceremony",
+    "title": "Drill & Ceremony",
+    "shortTitle": "Drill",
+    "description": "Commands, intervals, facing movements, cadence, and formations.",
+    "regulation": "TC 3-21.5",
+    "isFree": true,
+    "iconName": "Footprints",
+    "accentTint": "moss"
+  },
+  {
+    "id": "land-navigation",
+    "title": "Land Navigation",
+    "shortTitle": "Land Nav",
+    "description": "Map reading, grid coordinates, azimuths, terrain features, and pacing.",
+    "regulation": "TC 3-25.26",
+    "isFree": true,
+    "iconName": "Compass",
+    "accentTint": "amber"
+  },
+  {
+    "id": "weapons",
+    "title": "Weapons",
+    "shortTitle": "Weapons",
+    "description": "Carbine fundamentals, safety rules, clearing, zeroing, and malfunctions.",
+    "regulation": "TC 3-22.9",
+    "isFree": false,
+    "iconName": "Crosshair",
+    "accentTint": "slate"
+  },
+  {
+    "id": "first-aid",
+    "title": "First Aid",
+    "shortTitle": "First Aid",
+    "description": "MARCH sequence, hemorrhage control, shock, burns, and 9-line MEDEVAC.",
+    "regulation": "TC 4-02.1",
+    "isFree": false,
+    "iconName": "HeartPulse",
+    "accentTint": "sage"
+  },
+  {
+    "id": "army-programs",
+    "title": "Army Programs",
+    "shortTitle": "Programs",
+    "description": "Body composition, readiness, SHARP, EO, AER, BOSS, and Soldier support.",
+    "regulation": "AR 600-9 · AR 600-20",
+    "isFree": false,
+    "iconName": "Layers",
+    "accentTint": "stone"
+  },
+  {
+    "id": "customs-courtesies",
+    "title": "Customs & Courtesies",
+    "shortTitle": "Customs",
+    "description": "Saluting, colors, reveille and retreat, reporting, and flag protocol.",
+    "regulation": "AR 600-25 · TC 3-21.5",
+    "isFree": false,
+    "iconName": "Award",
+    "accentTint": "bronze"
+  },
+  {
+    "id": "military-justice",
+    "title": "Military Justice",
+    "shortTitle": "Justice",
+    "description": "UCMJ fundamentals, Articles 15 and 31, courts-martial, and punitive articles.",
+    "regulation": "MCM · UCMJ",
+    "isFree": false,
+    "iconName": "Scale",
+    "accentTint": "charcoal"
+  },
+  {
+    "id": "situational",
+    "title": "Situational Scenarios",
+    "shortTitle": "Scenarios",
+    "description": "Board-style leadership, ethics, safety, and Soldier-care scenario rubrics.",
+    "regulation": "ADP 6-22 · AR 600-20",
+    "isFree": true,
+    "iconName": "ShieldQuestion",
+    "accentTint": "amber"
+  }
+]
