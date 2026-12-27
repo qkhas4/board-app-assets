@@ -1,0 +1,2205 @@
+{
+  "steps": [
+    {
+      "id": 1,
+      "shortName": "Start Here",
+      "label": "STEP 1 · START HERE",
+      "plaque": "Know where you stand and what it takes.",
+      "lessons": [
+        {
+          "route": "board-101",
+          "title": "Board 101 Explainer",
+          "shortTitle": "Board 101"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "shortName": "The Promotion System",
+      "label": "STEP 2 · THE PROMOTION SYSTEM",
+      "plaque": "How selections work and what boards look for.",
+      "lessons": [
+        {
+          "route": "promotion-roadmap",
+          "title": "Promotion Roadmap",
+          "shortTitle": "Roadmap"
+        },
+        {
+          "route": "wizard",
+          "title": "Board Plan",
+          "shortTitle": "Board Plan"
+        },
+        {
+          "route": "board-faq",
+          "title": "Board FAQ",
+          "shortTitle": "Board FAQ"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "shortName": "Before the Board",
+      "label": "STEP 3 · BEFORE THE BOARD",
+      "plaque": "Prepare your packet, appearance & answers.",
+      "lessons": [
+        {
+          "route": "prep-hub",
+          "title": "Prep Overview",
+          "shortTitle": "Overview"
+        },
+        {
+          "route": "uniform-check",
+          "title": "Uniform Inspection",
+          "shortTitle": "Uniform"
+        },
+        {
+          "route": "report-rehearsal",
+          "title": "Report Rehearsal",
+          "shortTitle": "Report"
+        },
+        {
+          "route": "board-packet",
+          "title": "Board Packet",
+          "shortTitle": "Packet"
+        },
+        {
+          "route": "bio-builder",
+          "title": "Bio Builder",
+          "shortTitle": "Bio"
+        },
+        {
+          "route": "creeds",
+          "title": "Soldier & NCO Creeds",
+          "shortTitle": "Creeds"
+        },
+        {
+          "route": "unit-song",
+          "title": "Unit Song",
+          "shortTitle": "Unit Song"
+        },
+        {
+          "route": "my-chain",
+          "title": "My Chain of Command",
+          "shortTitle": "Chain"
+        },
+        {
+          "route": "current-events",
+          "title": "Current Events",
+          "shortTitle": "Events"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "shortName": "The Board Itself",
+      "label": "STEP 4 · THE BOARD ITSELF",
+      "plaque": "What to expect and how to own the room.",
+      "lessons": [
+        {
+          "route": "practice-hub",
+          "title": "Practice Overview",
+          "shortTitle": "Overview"
+        },
+        {
+          "route": "mock",
+          "title": "Mock Board",
+          "shortTitle": "Mock Board"
+        },
+        {
+          "route": "voice",
+          "title": "Voice Panel",
+          "shortTitle": "Voice Panel"
+        },
+        {
+          "route": "hands-free",
+          "title": "Hands-Free Audio",
+          "shortTitle": "Hands-Free"
+        },
+        {
+          "route": "situational-framework",
+          "title": "Situational Framework",
+          "shortTitle": "Situational"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "shortName": "After the Board",
+      "label": "STEP 5 · AFTER THE BOARD",
+      "plaque": "Results, feedback and next steps.",
+      "lessons": [
+        {
+          "route": "after-board",
+          "title": "After the Board",
+          "shortTitle": "Results & Next"
+        },
+        {
+          "route": "resource-cards",
+          "title": "Resource Cards",
+          "shortTitle": "Resources"
+        },
+        {
+          "route": "binder",
+          "title": "Board Binder",
+          "shortTitle": "Binder"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "shortName": "Subject Areas",
+      "label": "STEP 6 · SUBJECT AREAS",
+      "plaque": "Master the knowledge behind the questions.",
+      "lessons": [
+        {
+          "route": "study-hub",
+          "title": "All 9 Subject Decks",
+          "shortTitle": "Decks"
+        },
+        {
+          "route": "study",
+          "title": "Flashcard Study",
+          "shortTitle": "Flashcards"
+        },
+        {
+          "route": "quiz",
+          "title": "Multiple-Choice Quiz",
+          "shortTitle": "MC Quiz"
+        },
+        {
+          "route": "search",
+          "title": "Search & Sources",
+          "shortTitle": "Regulations"
+        },
+        {
+          "route": "custom-decks",
+          "title": "Personal Stacks",
+          "shortTitle": "My Stacks"
+        }
+      ]
+    }
+  ],
+  "wallSpecStats": [
+    {
+      "value": "600+",
+      "label": "MAX PROMOTION POINTS"
+    },
+    {
+      "value": "3",
+      "label": "WAYS TO EARN THE BOARD"
+    },
+    {
+      "value": "140",
+      "label": "QUESTIONS FREE"
+    }
+  ],
+  "board101": {
+    "panelRoles": [
+      {
+        "id": "president",
+        "role": "President of the Board",
+        "typicalRank": "Usually CSM or SGM",
+        "votes": "Leads & breaks ties",
+        "summary": "Runs the room, tells you when to be at attention or at ease, asks the opening questions, and keeps the pace formal."
+      },
+      {
+        "id": "members",
+        "role": "Voting Members",
+        "typicalRank": "Typically 1SGs, MSGs, or SFCs",
+        "votes": "Vote Go / No-Go",
+        "summary": "Usually 2 to 4 senior NCOs. Each owns a few subjects (like leadership, weapons, land nav, or Army programs) and scores your bearing and answers."
+      },
+      {
+        "id": "recorder",
+        "role": "Recorder",
+        "typicalRank": "Admin NCO / S1 rep",
+        "votes": "Non-voting",
+        "summary": "Tracks time, takes notes, checks your packet paperwork, and records each member’s score sheet for the president."
+      },
+      {
+        "id": "sponsor",
+        "role": "Sponsor",
+        "typicalRank": "Your NCO / Squad Leader / PSG",
+        "votes": "Non-voting",
+        "summary": "Stands up for you before you enter, reviews your packet beforehand, briefly introduces you, and walks out once told."
+      },
+      {
+        "id": "you",
+        "role": "You (Candidate)",
+        "typicalRank": "PV2 / PFC / SPC / SGT",
+        "votes": "Show your best",
+        "summary": "Report sharply, stay composed, look at whoever asked the question, and answer honestly and clearly."
+      }
+    ],
+    "flowSteps": [
+      {
+        "step": 1,
+        "title": "Sponsor introduces you",
+        "who": "Sponsor",
+        "detail": "You wait neatly outside while your sponsor goes in, hands off any updates, and gives a quick summary of your performance and readiness."
+      },
+      {
+        "step": 2,
+        "title": "Knock, enter, and report",
+        "who": "You",
+        "detail": "Knock three firm times, wait for \"Enter,\" march straight to the mark in front of the president, halt, salute, and report clearly.",
+        "exactLine": "Sergeant Major, SPC ___ reporting to the board as ordered."
+      },
+      {
+        "step": 3,
+        "title": "Attention / at ease when told",
+        "who": "President",
+        "detail": "Hold your salute until the president drops theirs. Wait to be told \"At ease\" or \"Take a seat\" before relaxing or sitting down."
+      },
+      {
+        "step": 4,
+        "title": "Introduction / Bio",
+        "who": "You",
+        "detail": "Give a crisp 30–90 second bio (name, MOS, unit, brief background, accomplishments, goals, why you are ready). Keep it natural and steady."
+      },
+      {
+        "step": 5,
+        "title": "Question rounds by subject",
+        "who": "Voting Members",
+        "detail": "Each member asks questions from their assigned topics — regulations, drill, land nav, weapons, first aid, Army programs, and creeds."
+      },
+      {
+        "step": 6,
+        "title": "Situational & judgment questions",
+        "who": "Panel",
+        "detail": "You may get a \"What would you do if…\" scenario to see how you think about Soldier care, ethics, safety, and following the chain of command."
+      },
+      {
+        "step": 7,
+        "title": "Closing statement",
+        "who": "You",
+        "detail": "If asked whether you have anything to add, thank the board briefly, express commitment to your unit and Soldiers, and keep it concise."
+      },
+      {
+        "step": 8,
+        "title": "Dismiss & report out",
+        "who": "You",
+        "detail": "When told you are dismissed, stand at attention, render a sharp salute, hold until returned, execute about-face, and march out smartly."
+      },
+      {
+        "step": 9,
+        "title": "Deliberation & results",
+        "who": "Chain of Command",
+        "detail": "The panel scores and discusses your packet and answers privately. Results come later through your chain of command and sponsor."
+      }
+    ],
+    "scoringAreas": [
+      {
+        "title": "Bearing & Appearance",
+        "description": "Sharp uniform, proper grooming, steady posture, crisp salute, and calm confidence even when a question is tough."
+      },
+      {
+        "title": "Oral Expression",
+        "description": "Loud enough to hear clearly, steady pace, minimal filler words (\"um\", \"uh\", \"like\"), and full direct answers."
+      },
+      {
+        "title": "Knowledge",
+        "description": "Solid grasp of basic Soldier skills, regulations, unit history, and current Army programs listed on your MOI."
+      },
+      {
+        "title": "Attitude & Potential",
+        "description": "Coachability, honesty when you do not know something, respect for the panel, and readiness to lead others."
+      }
+    ],
+    "dos": [
+      "Make eye contact with the member who asked the question (briefly scan the room on longer answers).",
+      "Answer the exact question asked — pause 2 seconds to organize your thought before speaking.",
+      "Say \"Sergeant Major / First Sergeant, I do not know the exact answer, but I will find out and get back to you\" instead of guessing.",
+      "Thank the board at the start and end."
+    ],
+    "donts": [
+      "Don’t bluff, make up regulation numbers, or argue with a board member’s correction.",
+      "Don’t stare at the ceiling, the floor, or fidget with your hands while thinking.",
+      "Don’t trash-talk your unit, leaders, or past supervisors during bio or scenarios.",
+      "Don’t rush out the door before your salute is returned and you’ve executed a proper facing movement."
+    ],
+    "prepChecklist": [
+      {
+        "title": "Uniform prep",
+        "detail": "Check fit, brass/badges, ribbons, boots/shoes, lint, strings, and AR 670-1 grooming at least 48 hours prior."
+      },
+      {
+        "title": "Documents & binder",
+        "detail": "Bring a clean, tabbed packet (and backup copies) reviewed by your sponsor so nothing is missing or expired."
+      },
+      {
+        "title": "Arrive early",
+        "detail": "Show up 15–30 minutes early so you can breathe, do a quick mirror check, and meet your sponsor calmly."
+      },
+      {
+        "title": "Rehearse out loud",
+        "detail": "Practice your bio, creeds, and reporting phrase standing up at full speaking volume — not just silently in your head."
+      }
+    ],
+    "mythsVsReality": [
+      {
+        "myth": "If I blank on one question, I automatically failed.",
+        "reality": "Board members care how you recover. Staying calm, saying you don’t know honestly, and crushing the next question often still earns a Go."
+      },
+      {
+        "myth": "You have to memorize every regulation word-for-word.",
+        "reality": "Plain, accurate answers usually beat robotic quotes. Know the core points and exact wording only for required creeds and key definitions."
+      },
+      {
+        "myth": "Boards are just trying to humiliate junior Soldiers.",
+        "reality": "Most panels are rooting for you to succeed. The formal tone tests composure under pressure — the same skill needed in front of Soldiers."
+      },
+      {
+        "myth": "My packet doesn’t matter if I answer questions well.",
+        "reality": "An outdated STP, unsigned counseling, or missing range card creates a poor first impression before you even walk through the door."
+      }
+    ]
+  },
+  "promotionRoadmap": {
+    "learnItems": [
+      {
+        "id": "tiers",
+        "title": "How promotions work (3 tiers)",
+        "summary": "Army enlisted promotions fall into three systems depending on rank.",
+        "points": [
+          "Decentralized (PV2, PFC, SPC): Usually automatic at TIS/TIG if qualified and commander does not deny. Waivers are commander-recommended and capped.",
+          "Semi-centralized (SGT, SSG): Requires commander recommendation, passing a local promotion board, PME (BLC for SGT, ALC for SSG), and beating the monthly HRC MOS cutoff score.",
+          "Centralized (SFC and above): Handled by HQDA/HRC evaluation boards Army-wide — not local unit boards."
+        ]
+      },
+      {
+        "id": "waivers",
+        "title": "Waivers (early advancement)",
+        "summary": "Waivers let standout junior Soldiers promote ahead of automatic dates — they are earned, never owed.",
+        "points": [
+          "PV2: 4mo TIS waiver (automatic 6mo).",
+          "PFC: 6mo TIS + 2mo TIG waiver (automatic 12mo + 4mo).",
+          "SPC: 18mo TIS + 3mo TIG waiver (automatic 24mo + 6mo).",
+          "Units receive capped waiver allocations. Earn one through top performance, PT/weapons excellence, zero flags, volunteering, college, and being squared away."
+        ]
+      },
+      {
+        "id": "zones",
+        "title": "Board zones (Secondary vs Primary)",
+        "summary": "Zones determine when you become eligible to appear before a promotion board and when you can pin.",
+        "points": [
+          "To SGT — Secondary: Board at 16mo TIS / 4mo TIG; pin-on at 18mo TIS / 6mo TIG.",
+          "To SGT — Primary: Board at 34mo TIS / 10mo TIG; pin-on at 36mo TIS / 12mo TIG.",
+          "To SSG — Secondary: 46mo TIS / 6mo TIG. Primary: 70mo TIS / 16mo TIG (verify exact board vs pin timing with AR 600-8-19 / S1).",
+          "Mandatory list integration exists if not recommended in certain primary-zone windows — verify current rules with S1."
+        ]
+      },
+      {
+        "id": "points",
+        "title": "Promotion points (800 max)",
+        "summary": "Your Promotion Point Worksheet (PPW) in IPPS-A is the official score. Caps differ slightly for SGT vs SSG.",
+        "points": [
+          "To SGT (800): Military Training 280 (Weapons 160 + AFT 120), Awards 145, MilEd 240, CivEd 135.",
+          "To SSG (800): Military Training 230 (Weapons 110 + AFT 120), Awards 165, MilEd 245, CivEd 160.",
+          "BLC/ALC graduation adds major points — always verify the current value in AR 600-8-19 / IPPS-A PPW.",
+          "Watch out for non-eligible courses: duplicate courses, FEMA courses, and MOS-producing courses may not count — verify before spending hours."
+        ]
+      },
+      {
+        "id": "cutoffs",
+        "title": "Cutoff scores (monthly, by MOS)",
+        "summary": "Points alone do NOT pin rank — your score must meet or beat HRC’s monthly cutoff for your exact MOS and rank.",
+        "points": [
+          "HRC publishes cutoff scores monthly based on Army strength needs per MOS.",
+          "Some months an MOS cutoff is high; other months it drops significantly — keep building points early so you are ready when it drops.",
+          "Verify official cutoff scores through HRC / IPPS-A / S1 — never rely on guessed numbers from random sites."
+        ]
+      },
+      {
+        "id": "flags",
+        "title": "Flags & eligibility blockers",
+        "summary": "A Suspension of Favorable Personnel Actions (Flag) pauses promotion and board eligibility until lifted.",
+        "points": [
+          "Common blockers include active flags, missing passing fitness test or height/weight screening, missing required PME (BLC/ALC), or outdated records.",
+          "Check IPPS-A and ask S1 well ahead of your window so paperwork issues don’t cost you a month of rank."
+        ]
+      },
+      {
+        "id": "cpl",
+        "title": "Corporal (CPL) explained",
+        "summary": "CPL is an E-4 noncommissioned officer rank — same pay grade as SPC, with NCO authority and responsibility.",
+        "points": [
+          "Under current guidance, lateral appointment to CPL happens after board recommendation and completing BLC (while awaiting cutoff to pin SGT).",
+          "Exact unit execution varies — verify timelines and duties with your chain of command and S1."
+        ]
+      },
+      {
+        "id": "stand-out",
+        "title": "How to stand out (beyond chasing points)",
+        "summary": "Never chase points at the expense of competence, integrity, or avoiding flags. Leaders promote Soldiers they trust.",
+        "points": [
+          "Be early, keep a squared uniform, know your job cold, and teach newer Soldiers.",
+          "Volunteer for hard tasks, stay physically and tactically sharp (PT + weapons), and take college classes.",
+          "Stay free of flags/UCMJ, take monthly counselings seriously with written goals, find a solid sponsor/mentor, and run mock boards early."
+        ]
+      }
+    ],
+    "standOutHabits": [
+      "Show up early with a squared-away uniform",
+      "Know your MOS job cold & teach others",
+      "Volunteer for hard tasks without complaining",
+      "Push PT/AFT and weapons excellence",
+      "Work on college/certs steadily",
+      "Zero flags, zero UCMJ issues",
+      "Keep monthly counselings with clear goals",
+      "Work with a sponsor/mentor & run mock boards"
+    ]
+  },
+  "boardFaq": {
+    "faqs": [
+      {
+        "id": "faq-dont-know",
+        "question": "What happens if I don’t know an answer?",
+        "answer": "Stay calm and do NOT guess. Address the member by rank, plainly say you do not know, explain which regulation, official site, or leader you would check to find out, and offer to follow up after the board. Good recovery often scores better than guessing.",
+        "verifyNote": "Practice inside the Don’t-Know Drill in the Practice hub.",
+        "keywords": "unknown blank miss recovery guess"
+      },
+      {
+        "id": "faq-length",
+        "question": "How long should answers be?",
+        "answer": "Aim for about 30–60 seconds on knowledge and situational questions — short enough to stay sharp, thorough enough to hit the key points. Direct factual questions (like a number or title) can be shorter and crisp.",
+        "verifyNote": "Practice timing and pace in Voice Board.",
+        "keywords": "time seconds pace long short"
+      },
+      {
+        "id": "faq-panel",
+        "question": "Who sits on the board?",
+        "answer": "Usually a President (often a CSM or SGM), voting senior NCO members (typically 1SGs, MSGs, or SFCs), a non-voting recorder, and your sponsor (who introduces you and does not vote).",
+        "verifyNote": "Exact composition varies — verify with your unit MOI.",
+        "keywords": "president voting members recorder sponsor panel"
+      },
+      {
+        "id": "faq-wear",
+        "question": "What do I wear?",
+        "answer": "Most Army boards require your current dress uniform as specified in your unit’s MOI (for example AGSU or ASU). Check every detail early and have your sponsor inspect you.",
+        "verifyNote": "Verify exact uniform and items against current AR 670-1 / DA PAM 670-1 and your MOI.",
+        "keywords": "uniform agsu asu dress clothes"
+      },
+      {
+        "id": "faq-report",
+        "question": "How do I report to the board?",
+        "answer": "Knock crisply, enter when called, walk straight to the reporting mark facing the President, salute (if directed), and state your rank, name, and reason for appearing. Sit only when told.",
+        "verifyNote": "Exact wording and door procedures vary — verify with your sponsor/MOI.",
+        "keywords": "knock salute enter report president"
+      },
+      {
+        "id": "faq-freeze",
+        "question": "What if I freeze?",
+        "answer": "Take one quiet breath, hold eye contact, and ask respectfully, \"Sergeant Major, could you please repeat the question?\" That buys thinking time while keeping strong bearing. If you still blank, use the Don’t-Know recovery cleanly.",
+        "verifyNote": "General board bearing guidance.",
+        "keywords": "nervous blank panic breath repeat"
+      },
+      {
+        "id": "faq-sponsor",
+        "question": "What does my sponsor do?",
+        "answer": "Your sponsor helps verify your packet and uniform before the board, conducts mock rehearsals, introduces you to the panel, sits to the side during questioning, and helps review feedback afterward.",
+        "verifyNote": "See the full Sponsor Brief in the Prep hub.",
+        "keywords": "sponsor help mock introduce"
+      },
+      {
+        "id": "faq-fail",
+        "question": "What happens if I fail / when can I go again?",
+        "answer": "You are not ruined — many strong NCOs did not pass on their first try. You should receive feedback on weak areas, a counseling session, and a plan to re-study before reappearing.",
+        "verifyNote": "Reappearance timing and policy depend on local policy / your unit MOI — verify with your chain of command.",
+        "keywords": "fail no-go reboard retry again counseling"
+      },
+      {
+        "id": "faq-points",
+        "question": "How are promotion points / cutoffs figured?",
+        "answer": "In general, promotion points combine categories such as military training, awards, military education, and civilian education, compared against monthly Army cutoff scores for your MOS and rank. Note: third-party websites often disagree or show outdated numbers.",
+        "verifyNote": "General explanation only — verify current rules in AR 600-8-19 and official IPPS-A / HRC updates.",
+        "keywords": "points cutoff score promotion erp stp ipps-a"
+      },
+      {
+        "id": "faq-flag",
+        "question": "Am I eligible if I’m flagged or on profile?",
+        "answer": "A flag (Suspension of Favorable Personnel Actions) generally pauses promotions and certain boards. Profiles depend on the type of board, medical limitations, and current Army policy.",
+        "verifyNote": "General guidance only — verify your exact eligibility with S1 and your chain of command.",
+        "keywords": "flag flagged profile medical eligible"
+      },
+      {
+        "id": "faq-study-first",
+        "question": "What should I study first?",
+        "answer": "Start with the exact subjects listed on your unit’s MOI, especially the ones you feel weakest in. Then drill your bio, creeds, Unit Song, Chain of Command, and mock spoken reps.",
+        "verifyNote": "Build a tailored schedule in the MOI Plan Builder.",
+        "keywords": "start first priority moi study plan"
+      },
+      {
+        "id": "faq-creed",
+        "question": "Which creed do I recite?",
+        "answer": "Soldier of the Month / junior boards commonly ask for the Soldier’s Creed, while promotion boards (SGT/SSG) commonly ask for the NCO Creed — and some boards ask for both or unit creeds.",
+        "verifyNote": "Always verify which creeds/songs are required in your MOI and board type.",
+        "keywords": "creed soldier nco recite"
+      }
+    ]
+  },
+  "uniformInspection": {
+    "disclaimer": "Verify placement/measurements against current AR 670-1 / DA PAM 670-1 and your sponsor — board follows your MOI.",
+    "ocpItems": [
+      {
+        "id": "ocp-hair",
+        "label": "Haircut / facial hair per regs",
+        "whatTheyCheck": "Clean taper, authorized length, shave or authorized grooming.",
+        "commonGig": "Overgrown neckline, stray whiskers, or uneven fade.",
+        "fixNow": "Clean up edges/shave before stepping into the hallway.",
+        "voiceCue": "Haircut and facial hair. Check neckline, ears, and shave.",
+        "zone": "head",
+        "banterKey": "haircut"
+      },
+      {
+        "id": "ocp-face",
+        "label": "Face / neck clean",
+        "whatTheyCheck": "No dirt, sleep marks, smudges, or unblended sunscreen.",
+        "commonGig": "Visible shaving irritation cream or grime along the collar line.",
+        "fixNow": "Quick wipe with a damp cloth and check in bright light.",
+        "voiceCue": "Face and neck clean. No smudges along the collar line.",
+        "zone": "head",
+        "banterKey": "haircut"
+      },
+      {
+        "id": "ocp-collar",
+        "label": "Collar",
+        "whatTheyCheck": "Flat, neat, and worn as directed by MOI/regs.",
+        "commonGig": "One collar point curled up or twisted under gear/straps.",
+        "fixNow": "Smooth both collar points flat and inspect the neck seam.",
+        "voiceCue": "Collar. Smooth and flat on both sides.",
+        "zone": "head",
+        "banterKey": "generic"
+      },
+      {
+        "id": "ocp-tapes",
+        "label": "Name tape + U.S. Army tape",
+        "whatTheyCheck": "Correct sides, exact spelling, subdued matching fabric.",
+        "commonGig": "Swapped sides, faded mismatched tape, or crooked hook-and-loop.",
+        "fixNow": "Re-seat straight on the proper sides; verify matching fade.",
+        "voiceCue": "Name tape and U.S. Army tape. Correct sides, spelling, and straight.",
+        "zone": "chest",
+        "banterKey": "tapes"
+      },
+      {
+        "id": "ocp-rank",
+        "label": "Rank insignia centered / secure",
+        "whatTheyCheck": "Centered, right-side up, secure hook-and-loop or sewn.",
+        "commonGig": "Upside-down, tilted, or lifting corner on the rank patch.",
+        "fixNow": "Press firmly flat and confirm orientation in the mirror.",
+        "voiceCue": "Rank insignia. Centered, right-side up, and locked down.",
+        "zone": "chest",
+        "banterKey": "tapes"
+      },
+      {
+        "id": "ocp-badges",
+        "label": "Skill badges above tape",
+        "whatTheyCheck": "Authorized wear, correct precedence order, matching finish.",
+        "commonGig": "Badge worn out of order or missing supporting orders.",
+        "fixNow": "Confirm placement and order with your sponsor / S1.",
+        "voiceCue": "Skill badges above the tape. Check order and alignment.",
+        "zone": "chest",
+        "banterKey": "tapes",
+        "verifyS1": true
+      },
+      {
+        "id": "ocp-unit-patch",
+        "label": "Unit patch (left shoulder)",
+        "whatTheyCheck": "Current unit patch flat, centered, and edges flush.",
+        "commonGig": "Peeling corners or lint collected around the hook-and-loop.",
+        "fixNow": "Peel, clear fuzz, and press flat squarely on the left sleeve.",
+        "voiceCue": "Left shoulder unit patch. Centered and pressed flat.",
+        "zone": "shoulders",
+        "banterKey": "tapes"
+      },
+      {
+        "id": "ocp-flag",
+        "label": "Flag + combat patch (right shoulder)",
+        "whatTheyCheck": "Reverse flag facing forward, proper orientation and order.",
+        "commonGig": "Flag flipped backwards or SSI-MOHC placed out of order.",
+        "fixNow": "Verify stars face forward and confirm wear with sponsor.",
+        "voiceCue": "Right shoulder flag and combat patch. Stars forward, flat and clean.",
+        "zone": "shoulders",
+        "banterKey": "tapes"
+      },
+      {
+        "id": "ocp-sleeve-pockets",
+        "label": "Sleeve pockets / pens",
+        "whatTheyCheck": "Flaps flat, secured, no bulging items or oversized pens.",
+        "commonGig": "Loud colored pen clip or bulging pocket flap.",
+        "fixNow": "Empty extra bulk; keep authorized plain pen tucked cleanly.",
+        "voiceCue": "Sleeve pockets and pens. Flaps flat, no excess bulk.",
+        "zone": "chest",
+        "banterKey": "generic"
+      },
+      {
+        "id": "ocp-cuffs",
+        "label": "Cuffs",
+        "whatTheyCheck": "Evenly adjusted, fastened properly, clean edges.",
+        "commonGig": "One sleeve cuff unbuttoned or uneven between wrists.",
+        "fixNow": "Match both wrist cuffs cleanly and tug sleeves even.",
+        "voiceCue": "Cuffs. Matched and fastened evenly on both wrists.",
+        "zone": "chest",
+        "banterKey": "generic"
+      },
+      {
+        "id": "ocp-shirt-fit",
+        "label": "Shirt tucked / bloused correctly",
+        "whatTheyCheck": "Worn smoothly at proper length per AR 670-1 / MOI.",
+        "commonGig": "Bunched fabric, twisted seams, or uneven hem.",
+        "fixNow": "Straighten top evenly around torso and reset seams.",
+        "voiceCue": "Coat alignment. Straight, smooth, and worn per regs.",
+        "zone": "belt",
+        "banterKey": "gig-line"
+      },
+      {
+        "id": "ocp-belt",
+        "label": "BELT (tan rigger belt)",
+        "whatTheyCheck": "Authorized tan rigger belt, correct buckle, no fraying, excess secured.",
+        "commonGig": "Off-center buckle, frayed end, or dangling excess tip.",
+        "fixNow": "Center buckle on fly, trim/burn stray fuzz per unit norm, secure excess.",
+        "voiceCue": "Belt. Tan rigger belt, centered buckle, no fraying, excess secured.",
+        "zone": "belt",
+        "banterKey": "belt"
+      },
+      {
+        "id": "ocp-pockets",
+        "label": "Trousers pockets buttoned / flat",
+        "whatTheyCheck": "Cargo and back pockets buttoned/secured flat, no bulky gear.",
+        "commonGig": "Phone outline, bulging wallet, or open cargo flap.",
+        "fixNow": "Remove bulky items (leave phone outside room) and fasten flaps.",
+        "voiceCue": "Trousers pockets. Buttoned flat and empty of bulk.",
+        "zone": "belt",
+        "banterKey": "generic"
+      },
+      {
+        "id": "ocp-blousing",
+        "label": "Blousing over boots",
+        "whatTheyCheck": "Neat, even blousing across both legs at matching height.",
+        "commonGig": "One boot bloused higher, uneven droop, or elastic showing.",
+        "fixNow": "Re-tuck blousing evenly around both boot tops.",
+        "voiceCue": "Blousing. Even height on both boots with no elastic showing.",
+        "zone": "boots",
+        "banterKey": "boots"
+      },
+      {
+        "id": "ocp-boots",
+        "label": "Boots clean / serviceable / laces tucked",
+        "whatTheyCheck": "Brushed clean, serviceable soles, laces tucked inside.",
+        "commonGig": "Muddy toe box, untucked flopping laces, or frayed eyelets.",
+        "fixNow": "Brush off dust, double-knot, and tuck all lace loops neatly.",
+        "voiceCue": "Boots. Clean, serviceable, and laces completely tucked.",
+        "zone": "boots",
+        "banterKey": "boots"
+      },
+      {
+        "id": "ocp-lint",
+        "label": "Loose threads / lint",
+        "whatTheyCheck": "Zero Irish pennants, stray threads, pet hair, or pocket fuzz.",
+        "commonGig": "Hanging thread on pocket corner, collar, or belt loop.",
+        "fixNow": "Clip loose threads close with nail clippers and hit with lint roller.",
+        "voiceCue": "Loose threads and lint. Front, back, pockets, and shoulders.",
+        "zone": "chest",
+        "banterKey": "lint"
+      },
+      {
+        "id": "ocp-dog-tags",
+        "label": "DOG TAGS (under shirt)",
+        "whatTheyCheck": "Worn correctly under shirt, chain correct, info current.",
+        "commonGig": "Left on nightstand, tangled chain, or sticking above neckline.",
+        "fixNow": "Confirm tags are on underneath shirt (never enter tag info in any app).",
+        "voiceCue": "Dog tags. On under the shirt, chain clean, info current.",
+        "zone": "chest",
+        "banterKey": "dog-tags"
+      },
+      {
+        "id": "ocp-id",
+        "label": "ID card",
+        "whatTheyCheck": "Valid CAC / military ID ready on your person.",
+        "commonGig": "Expired CAC or left inside a bag or car.",
+        "fixNow": "Verify it is in your pocket and not expired.",
+        "voiceCue": "ID card. On your person and unexpired.",
+        "zone": "belt",
+        "banterKey": "generic"
+      },
+      {
+        "id": "ocp-jewelry",
+        "label": "Watch / bracelet / jewelry within regs",
+        "whatTheyCheck": "Conservative watch, authorized rings/earrings only.",
+        "commonGig": "Oversized bright smartwatch band or extra unauthorized rings.",
+        "fixNow": "Swap to a subdued conservative band or remove extra pieces.",
+        "voiceCue": "Jewelry check. Watch, rings, and bracelets within regs.",
+        "zone": "belt",
+        "banterKey": "generic"
+      },
+      {
+        "id": "ocp-nails",
+        "label": "Nails clean / trimmed",
+        "whatTheyCheck": "Trimmed, clean, and within current grooming rules.",
+        "commonGig": "Dirt under nails or uneven jagged edges.",
+        "fixNow": "Wash hands, scrub under nails, and trim evenly.",
+        "voiceCue": "Nails. Clean, trimmed, and squared away.",
+        "zone": "belt",
+        "banterKey": "generic"
+      },
+      {
+        "id": "ocp-pen-notebook",
+        "label": "Pen + notebook in pocket",
+        "whatTheyCheck": "Working black pen and small pocket notebook ready.",
+        "commonGig": "Out-of-ink pen or forgetting a notepad for post-board notes.",
+        "fixNow": "Test the pen ink and tuck both neatly flat.",
+        "voiceCue": "Pen and notebook. Working black pen ready in pocket.",
+        "zone": "chest",
+        "banterKey": "generic"
+      },
+      {
+        "id": "ocp-packet",
+        "label": "Packet in hand",
+        "whatTheyCheck": "Complete, tabbed, clean board packet ready per MOI.",
+        "commonGig": "Bent folder, missing signature page, or left in the barracks.",
+        "fixNow": "Verify tabs and carry cleanly — open Board Packet to double-check.",
+        "voiceCue": "Board packet in hand. Complete, clean, and ready to present.",
+        "zone": "belt",
+        "banterKey": "generic",
+        "linkPacket": true
+      }
+    ],
+    "agsuItems": [
+      {
+        "id": "agsu-hair",
+        "label": "Haircut / shave",
+        "whatTheyCheck": "Clean taper, authorized grooming, fresh shave.",
+        "commonGig": "Unkempt neckline or stubble missed near the jawline.",
+        "fixNow": "Clean up neckline and shave cleanly before dressing.",
+        "voiceCue": "Haircut and shave. Fresh edges and clean neckline.",
+        "zone": "head",
+        "banterKey": "haircut"
+      },
+      {
+        "id": "agsu-collar",
+        "label": "Collar insignia (U.S. + branch)",
+        "whatTheyCheck": "Correct side placement, upright, level, secure backing.",
+        "commonGig": "Flipped side, crooked branch disk, or loose clutch back.",
+        "fixNow": "Check AR 670-1 / DA PAM 670-1 guide with your sponsor and tighten backs.",
+        "voiceCue": "Collar insignia. U.S. and branch upright, level, and tight.",
+        "zone": "head",
+        "banterKey": "tapes"
+      },
+      {
+        "id": "agsu-tie",
+        "label": "Tie / neck tab straight + length",
+        "whatTheyCheck": "Centered knot, clean dimple, proper length per regs.",
+        "commonGig": "Crooked knot, collar button showing, or tie too short/long.",
+        "fixNow": "Re-tie snug against top button and double-check length in mirror.",
+        "voiceCue": "Tie or neck tab. Straight, centered, and proper length.",
+        "zone": "head",
+        "banterKey": "gig-line"
+      },
+      {
+        "id": "agsu-gigline",
+        "label": "Shirt gig line (buttons, buckle, fly)",
+        "whatTheyCheck": "Shirt placket, belt buckle edge, and trouser fly aligned straight.",
+        "commonGig": "Off-center belt buckle or shirt twisting sideways after sitting.",
+        "fixNow": "Stand tall, tug shirt keepers/tuck tight, and re-align all three points.",
+        "voiceCue": "Gig line. Shirt buttons, belt buckle, and fly straight down.",
+        "zone": "belt",
+        "banterKey": "gig-line"
+      },
+      {
+        "id": "agsu-nameplate",
+        "label": "Nameplate correct side / level",
+        "whatTheyCheck": "Right side, level, smudge-free, exact spelling.",
+        "commonGig": "Tilted nameplate, fingerprints, or worn clutch back.",
+        "fixNow": "Wipe clean with a soft cloth, level it, and lock the backs.",
+        "voiceCue": "Nameplate. Correct side, spotless, and dead level.",
+        "zone": "chest",
+        "banterKey": "tapes"
+      },
+      {
+        "id": "agsu-ribbons",
+        "label": "Ribbons order / level / no duplicates",
+        "whatTheyCheck": "Authorized precedence order, level rack, zero duplicates or frays.",
+        "commonGig": "Upside-down ribbon, mismatched rack, or missing order in STP.",
+        "fixNow": "Verify ribbon order against your STP and confirm with sponsor / S1.",
+        "voiceCue": "Ribbons. Correct order, level, clean, and no duplicates.",
+        "zone": "chest",
+        "banterKey": "tapes",
+        "verifyS1": true
+      },
+      {
+        "id": "agsu-badges",
+        "label": "Badges order",
+        "whatTheyCheck": "Authorized badges, clean finish, proper precedence.",
+        "commonGig": "Badge tilted or worn without supporting order.",
+        "fixNow": "Confirm badge order with your sponsor / S1 before board day.",
+        "voiceCue": "Badges. Authorized, polished, and in proper order.",
+        "zone": "chest",
+        "banterKey": "tapes",
+        "verifyS1": true
+      },
+      {
+        "id": "agsu-jacket",
+        "label": "Jacket fit / buttons",
+        "whatTheyCheck": "Clean drape, all buttons secured, lapels lying flat.",
+        "commonGig": "Pulled waist button, missed button, or wrinkled hem.",
+        "fixNow": "Steam lightly, fasten properly, and brush lapels smooth.",
+        "voiceCue": "Jacket fit and buttons. Smooth drape, fastened cleanly.",
+        "zone": "chest",
+        "banterKey": "generic"
+      },
+      {
+        "id": "agsu-shoulder-rank",
+        "label": "Shoulder boards / sleeve rank (if applicable)",
+        "whatTheyCheck": "Matches current rank, centered/sewn cleanly (tap N/A if not worn).",
+        "commonGig": "Outdated rank or loose shoulder-loop edge.",
+        "fixNow": "Confirm current rank matches your STP and press edges flat.",
+        "voiceCue": "Shoulder boards or sleeve rank. Match current rank, mark N/A if not applicable.",
+        "zone": "shoulders",
+        "banterKey": "tapes"
+      },
+      {
+        "id": "agsu-belt",
+        "label": "BELT buckle polished / aligned",
+        "whatTheyCheck": "Correct belt, polished scratch-free buckle aligned on gig line.",
+        "commonGig": "Fingerprints, tarnish, or off-center buckle.",
+        "fixNow": "Buff buckle with a microfiber cloth and align on the gig line.",
+        "voiceCue": "Belt buckle. Polished, smudge-free, and locked on the gig line.",
+        "zone": "belt",
+        "banterKey": "belt"
+      },
+      {
+        "id": "agsu-trousers",
+        "label": "Trousers crease / break",
+        "whatTheyCheck": "Crisp straight crease and clean break over shoes.",
+        "commonGig": "Double crease, bagging knee, or hems dragging.",
+        "fixNow": "Press with a damp press cloth (avoid shiny iron marks).",
+        "voiceCue": "Trousers. Crisp crease and clean break over the shoes.",
+        "zone": "boots",
+        "banterKey": "boots"
+      },
+      {
+        "id": "agsu-shoes",
+        "label": "Shoes polished / heels",
+        "whatTheyCheck": "Uniform shine, scuff-free toes, clean welt and heel edges.",
+        "commonGig": "Dusty welt, scuffed inner heels, or dull toe cap.",
+        "fixNow": "Quick brush/buff and wipe heel edges right before walking in.",
+        "voiceCue": "Shoes. Polished toe caps, clean welt and heels.",
+        "zone": "boots",
+        "banterKey": "boots"
+      },
+      {
+        "id": "agsu-socks",
+        "label": "Socks correct color",
+        "whatTheyCheck": "Authorized plain dark dress socks visible when seated.",
+        "commonGig": "White athletic socks or patterned socks peeking above shoes.",
+        "fixNow": "Swap to plain authorized dark dress socks — test seated.",
+        "voiceCue": "Socks. Correct plain dark color, even when seated.",
+        "zone": "boots",
+        "banterKey": "boots"
+      },
+      {
+        "id": "agsu-lint",
+        "label": "Lint / threads",
+        "whatTheyCheck": "Zero lint, hair, stray threads, or dandruff on shoulders.",
+        "commonGig": "Fine white fuzz on the shoulders, back, or lapels.",
+        "fixNow": "Lint-roll front, shoulders, cuffs, and back with a buddy check.",
+        "voiceCue": "Lint and loose threads. Roll shoulders, back, and lapels.",
+        "zone": "chest",
+        "banterKey": "lint"
+      },
+      {
+        "id": "agsu-dog-tags",
+        "label": "DOG TAGS (under shirt)",
+        "whatTheyCheck": "Worn properly under shirt, chain clean, info current.",
+        "commonGig": "Forgotten at home or peeking out by the collar.",
+        "fixNow": "Confirm tags are on under the shirt (never enter tag info in any app).",
+        "voiceCue": "Dog tags. On under the shirt and hidden neatly.",
+        "zone": "chest",
+        "banterKey": "dog-tags"
+      },
+      {
+        "id": "agsu-id",
+        "label": "ID card",
+        "whatTheyCheck": "Valid CAC / military ID carried on your person.",
+        "commonGig": "Left in your OCP pocket or car.",
+        "fixNow": "Move your valid ID to your AGSU pocket now.",
+        "voiceCue": "ID card. Check your pocket and expiration date.",
+        "zone": "belt",
+        "banterKey": "generic"
+      },
+      {
+        "id": "agsu-awards-stp",
+        "label": "Awards match STP / DA 638s",
+        "whatTheyCheck": "Every ribbon and badge matches official STP/orders in your packet.",
+        "commonGig": "Award worn with no order on file, or missing recent award.",
+        "fixNow": "Open Board Packet to cross-check STP and award orders line-by-line.",
+        "voiceCue": "Awards match your STP and DA 638s. Cross-check with your Board Packet.",
+        "zone": "chest",
+        "banterKey": "tapes",
+        "verifyS1": true,
+        "linkPacket": true
+      },
+      {
+        "id": "agsu-pen-notebook",
+        "label": "Pen / notebook",
+        "whatTheyCheck": "Black working pen and slim notebook tucked flat.",
+        "commonGig": "Bulky notebook spoiling the jacket chest line.",
+        "fixNow": "Use a slim pad and verify pen writes smoothly.",
+        "voiceCue": "Pen and notebook. Slim, tucked flat, and working.",
+        "zone": "chest",
+        "banterKey": "generic"
+      }
+    ],
+    "dayBeforeChecklist": [
+      {
+        "id": "db-layout",
+        "label": "Lay out complete uniform",
+        "note": "Head to toe on hanger/rack — verify nothing is missing."
+      },
+      {
+        "id": "db-iron",
+        "label": "Iron / steam uniform",
+        "note": "Use a press cloth on dress fabric; smooth collars and creases."
+      },
+      {
+        "id": "db-polish",
+        "label": "Polish boots / shoes + buckle",
+        "note": "Clean soles, edges, heels, and buff belt buckle smudge-free."
+      },
+      {
+        "id": "db-lint",
+        "label": "Lint roll front, back & shoulders",
+        "note": "Clip loose threads close; stash a pocket roller for morning."
+      },
+      {
+        "id": "db-tapes",
+        "label": "Check tapes, badges & ribbons",
+        "note": "Verify order against STP and current AR 670-1 / DA PAM 670-1."
+      },
+      {
+        "id": "db-spares",
+        "label": "Pack spare tapes / backs / batteries",
+        "note": "Extra clutch backs, small lint sheet, and watch battery check."
+      },
+      {
+        "id": "db-packet",
+        "label": "Stage packet + ID by the door",
+        "note": "Tabbed, signed, clean, and impossible to walk past."
+      },
+      {
+        "id": "db-sponsor",
+        "label": "Complete sponsor uniform check",
+        "note": "Second pair of eyes catches crooked insignia and rear threads."
+      }
+    ],
+    "morningOfChecklist": [
+      {
+        "id": "mo-mirror",
+        "label": "Final mirror check head-to-toe",
+        "note": "Use Mirror Mode in bright light before stepping out."
+      },
+      {
+        "id": "mo-gig",
+        "label": "Check gig line & belt buckle",
+        "note": "Shirt, buckle, and fly straight; adjust after sitting/driving."
+      },
+      {
+        "id": "mo-tags",
+        "label": "Dog tags on under shirt",
+        "note": "Confirm worn properly and tucked away."
+      },
+      {
+        "id": "mo-id",
+        "label": "ID card on person",
+        "note": "CAC unexpired and in pocket."
+      },
+      {
+        "id": "mo-pen",
+        "label": "Pen + notebook ready",
+        "note": "Black working pen tucked flat."
+      },
+      {
+        "id": "mo-packet",
+        "label": "Board packet in hand",
+        "note": "Clean folder, zero bent corners."
+      },
+      {
+        "id": "mo-hydrate",
+        "label": "Eat lightly & hydrate",
+        "note": "Avoid dry mouth and jitters before reporting in."
+      },
+      {
+        "id": "mo-early",
+        "label": "Arrive early & final lint check",
+        "note": "Do one last buddy check outside the waiting area."
+      }
+    ],
+    "mirrorZoneLabels": {
+      "head": "Head / Shoulders",
+      "shoulders": "Head / Shoulders",
+      "chest": "Chest Tapes / Badges",
+      "belt": "Belt Line",
+      "boots": "Boots / Shoes"
+    },
+    "legacyChecklistGroups": [
+      {
+        "id": "day-before",
+        "title": "Day before the board",
+        "subtitle": "Fix problems early so board morning stays calm.",
+        "items": [
+          {
+            "id": "u-fit",
+            "label": "Uniform fit checked",
+            "note": "Jacket, trousers/skirt, and shirt fit cleanly without pulling or bunching."
+          },
+          {
+            "id": "u-clean",
+            "label": "Clean, lint-free & pressed",
+            "note": "No stains, loose threads, pet hair, or heavy wrinkles."
+          },
+          {
+            "id": "u-insignia",
+            "label": "Insignia placement verified",
+            "note": "Double-check every pin/patch against current AR 670-1 / DA PAM 670-1 and your sponsor."
+          },
+          {
+            "id": "u-ribbons",
+            "label": "Ribbons & badges order checked",
+            "note": "Confirm precedence and mounting order matches your current record (ERB/STP)."
+          },
+          {
+            "id": "u-boots",
+            "label": "Boots / dress shoes cleaned & shined",
+            "note": "Inspect scuffs, laces, heels, and soles under bright light."
+          },
+          {
+            "id": "u-haircut",
+            "label": "Haircut & grooming ready",
+            "note": "Confirm current grooming standard with AR 670-1 and your sponsor."
+          },
+          {
+            "id": "u-nails",
+            "label": "Nails clean & trimmed",
+            "note": "Check hands since your salute and hand posture are visible up close."
+          },
+          {
+            "id": "u-bag",
+            "label": "Pack board-day items",
+            "note": "Pen, small notebook, military ID card, updated board packet folder."
+          }
+        ]
+      },
+      {
+        "id": "morning-of",
+        "title": "Morning of the board",
+        "subtitle": "Quick final mirror check + sponsor glance.",
+        "items": [
+          {
+            "id": "m-shave",
+            "label": "Fresh shave / neat grooming check",
+            "note": "Check neckline, eyebrows, and ears in natural light."
+          },
+          {
+            "id": "m-mirror",
+            "label": "Uniform straight after dressing",
+            "note": "Check seams, belt/buckle alignment, and pocket flaps."
+          },
+          {
+            "id": "m-threads",
+            "label": "Final loose-thread & lint sweep",
+            "note": "Roll shoulders, back, sleeves, and lower legs."
+          },
+          {
+            "id": "m-shoes",
+            "label": "Quick buff on boots / shoes",
+            "note": "Wipe away car dust after arriving at the building."
+          },
+          {
+            "id": "m-items",
+            "label": "Bring-along check",
+            "note": "ID card, pen, notebook, board packet, and water bottle (left outside)."
+          },
+          {
+            "id": "m-sponsor",
+            "label": "5-minute sponsor inspection",
+            "note": "Have your sponsor check back, collar, ribbons, and headgear before entering."
+          }
+        ]
+      }
+    ]
+  },
+  "reportRehearsal": {
+    "steps": [
+      {
+        "id": "knock",
+        "title": "1. Knock cleanly",
+        "spokenPrompt": "Candidate, stand outside the closed door and knock when instructed.",
+        "scriptExample": "Three sharp, firm knocks — wait silently for \"Enter!\"",
+        "tip": "Don’t peek inside, fidget, or adjust your jacket while waiting. Keep heels together and breathe steady.",
+        "checklist": [
+          "Uniform & ID card squared away",
+          "Phone silent/off and left outside",
+          "Three crisp knocks, wait for \"Enter\""
+        ]
+      },
+      {
+        "id": "enter",
+        "title": "2. Enter & march to the mark",
+        "spokenPrompt": "Enter! Move directly to the reporting mark in front of the President.",
+        "scriptExample": "Walk/march smartly straight to the centered mark (usually 2–3 paces in front of the table).",
+        "tip": "Look straight ahead at the President, halt cleanly, and keep your arms controlled.",
+        "checklist": [
+          "Open and close door smoothly (per MOI)",
+          "Take direct path to centered mark",
+          "Halt squarely facing the President"
+        ]
+      },
+      {
+        "id": "report",
+        "title": "3. Report to the President",
+        "spokenPrompt": "Report to the President of the board now.",
+        "scriptExample": "Hold salute (if required by MOI): \"Sergeant Major, [Rank Last Name] reporting to the board as ordered!\" Hold until returned.",
+        "tip": "Project your voice clearly without shouting. Drop salute cleanly only AFTER the President drops theirs.",
+        "checklist": [
+          "Crisp salute held until returned",
+          "State President’s title, your rank/name, and purpose",
+          "Clear, confident volume"
+        ]
+      },
+      {
+        "id": "sit",
+        "title": "4. Sit only when told",
+        "spokenPrompt": "Stand at ease or take a seat only when the board tells you to.",
+        "scriptExample": "Wait at attention. When told \"Have a seat,\" say \"Thank you, Sergeant Major\" and sit straight.",
+        "tip": "Never drop back into the chair or cross legs. Sit toward the front edge with feet flat and hands on thighs.",
+        "checklist": [
+          "Do not sit until invited",
+          "Say thank you politely",
+          "Back straight, feet flat, hands resting still"
+        ]
+      },
+      {
+        "id": "posture",
+        "title": "5. Answer posture & eye contact",
+        "spokenPrompt": "A board member asks: \"How do you maintain bearing when you don’t know an answer?\"",
+        "scriptExample": "Turn eyes to the member who asked the question. Begin with their rank/title (\"First Sergeant, ...\"). Finish with steady bearing.",
+        "tip": "Pause 1–2 seconds before answering so you speak in clean sentences instead of \"um\" or \"uh\".",
+        "checklist": [
+          "Look directly at the board member asking",
+          "Address them by proper rank/title",
+          "Calm pace, no fidgeting or shrugging"
+        ]
+      },
+      {
+        "id": "closing",
+        "title": "6. Closing statement / creed",
+        "spokenPrompt": "Board President asks: \"Do you have anything to add for the board?\"",
+        "scriptExample": "\"Thank you for your time and the opportunity to appear before this board, Sergeant Major.\" (Recite creed only if instructed.)",
+        "tip": "Keep closing brief, respectful, and sincere. Don’t make excuses for missed questions.",
+        "checklist": [
+          "Thank the board genuinely",
+          "Keep closing under 20 seconds",
+          "Recite creed with sharp volume if directed"
+        ]
+      },
+      {
+        "id": "exit",
+        "title": "7. Exit cleanly",
+        "spokenPrompt": "Candidate, you are dismissed. Execute your exit.",
+        "scriptExample": "Stand up cleanly, return to attention, salute until returned (if instructed), execute facing movement, and exit without rushing.",
+        "tip": "The board watches you until the door closes. Hold your bearing all the way out.",
+        "checklist": [
+          "Stand quietly and push chair in if instructed",
+          "Wait for salute return before dropping",
+          "Close door gently and stay composed outside"
+        ]
+      }
+    ]
+  },
+  "boardPacket": {
+    "groups": [
+      "Personnel",
+      "Evaluations & Counseling",
+      "Fitness & Medical",
+      "Training & Weapons",
+      "Education & Awards"
+    ],
+    "items": [
+      {
+        "id": "da-3355",
+        "group": "Personnel",
+        "title": "Promotion Point Worksheet",
+        "formTag": "DA 3355 / PPW",
+        "plainWhat": "Your summary sheet showing promotion points earned from weapons, fitness, awards, military education, and civilian education.",
+        "whereToGet": "IPPS-A / S1 (HR Specialist)",
+        "whoSigns": "Reviewed by you & verified by S1 / Promotion Clerk",
+        "validity": "Current month / prior to cutoff date",
+        "whatBoardLooksFor": "Every point claimed is backed up by a certificate, order, or record in iPERMS/IPPS-A.",
+        "commonErrors": "Missing points from recent awards or correspondence hours, or claiming items with no supporting document uploaded.",
+        "actionSummary": "Pull latest PPW from S1/IPPS-A and verify every point matches your docs."
+      },
+      {
+        "id": "stp",
+        "group": "Personnel",
+        "title": "Soldier Talent Profile (STP)",
+        "formTag": "IPPS-A STP (ex-ERB)",
+        "plainWhat": "Your official one-page career snapshot — MOS, assignment history, deployments, awards, schools, and civilian education.",
+        "whereToGet": "IPPS-A self-service (My Profile / Talent Profile)",
+        "whoSigns": "System-generated (review with S1 for errors)",
+        "validity": "Freshly printed within 14–30 days of board",
+        "whatBoardLooksFor": "Accurate, clean, up-to-date record that matches your uniform awards and spoken bio.",
+        "commonErrors": "Outdated STP is the #1 board packet error — missing recent awards, wrong duty position, or outdated height/weight/ACFT data.",
+        "actionSummary": "Print fresh STP from IPPS-A and submit PAR/corrections to S1 if wrong."
+      },
+      {
+        "id": "bio-sponsor-photo",
+        "group": "Personnel",
+        "title": "Board Bio Sheet, Sponsor Letter & Photo (if MOI)",
+        "formTag": "MOI Specific",
+        "plainWhat": "Short typed bio sheet, optional sponsor recommendation letter, and DA photo ONLY if explicitly requested by your unit MOI.",
+        "whereToGet": "Bio Builder in this app · Sponsor for memo · Photo lab if MOI requires",
+        "whoSigns": "You (bio) / Sponsor or Commander (letter if required)",
+        "validity": "Current for this board date",
+        "whatBoardLooksFor": "Clean formatting, zero typos, professional photo (if required), and accurate dates.",
+        "commonErrors": "Submitting an outdated bio, wrong board date, spelling mistakes, or forgetting to check if MOI asks for a DA photo.",
+        "actionSummary": "Draft/export your bio in Bio Builder and confirm MOI photo/letter rules.",
+        "linkBioBuilder": true
+      },
+      {
+        "id": "da-4856",
+        "group": "Evaluations & Counseling",
+        "title": "Counseling Packet",
+        "formTag": "DA 4856",
+        "plainWhat": "Monthly developmental (growth) counselings plus any event-oriented counselings required by your unit MOI.",
+        "whereToGet": "First-line leader (Squad Leader / Team Leader) or unit counseling folder",
+        "whoSigns": "Counselor AND you (both signed & dated)",
+        "validity": "Continuous monthly coverage (check MOI for how many months back)",
+        "whatBoardLooksFor": "Consistent mentoring, clear goals, plan-of-action follow-up, and completed signature blocks.",
+        "commonErrors": "Missing months, blank \"Individual’s signature / date\" boxes, or unsigned Plan of Action assessment lines.",
+        "actionSummary": "Gather required DA 4856s from first-line leader and check every signature."
+      },
+      {
+        "id": "ncoers",
+        "group": "Evaluations & Counseling",
+        "title": "NCOERs (if applicable)",
+        "formTag": "DA 2166-9 (SGT/SSG+)",
+        "plainWhat": "Past Noncommissioned Officer Evaluation Reports if you are already an NCO going to a higher board or NCO of the Quarter.",
+        "whereToGet": "iPERMS / EES (Evaluation Entry System)",
+        "whoSigns": "Rater, Senior Rater, and Rated NCO",
+        "validity": "No gaps in rated months (thru dates continuous)",
+        "whatBoardLooksFor": "Clean thru dates, strong quantifiable bullets, and zero missing signatures.",
+        "commonErrors": "Gap in rating dates, missing final signature in iPERMS, or outdated copy without Senior Rater block.",
+        "actionSummary": "Download all finalized NCOERs from iPERMS and check thru dates."
+      },
+      {
+        "id": "da-705",
+        "group": "Fitness & Medical",
+        "title": "Fitness Scorecard",
+        "formTag": "DA 705 (AFT / ACFT)",
+        "plainWhat": "Your latest official Army fitness test scorecard showing raw event scores, total points, and pass/go status.",
+        "whereToGet": "DTMS / Training Room / Company Master Fitness Trainer",
+        "whoSigns": "Grader & OIC/NCOIC (and you per unit SOP)",
+        "validity": "Current record test (typically within 6–12 months per policy/MOI)",
+        "whatBoardLooksFor": "Passing record test, current date, legible numbers, and valid signatures.",
+        "commonErrors": "Bringing a diagnostic instead of record test, expired test date, or missing grader/OIC signature.",
+        "actionSummary": "Pull latest signed record DA 705 from DTMS / Training Room."
+      },
+      {
+        "id": "da-5500",
+        "group": "Fitness & Medical",
+        "title": "Body Composition Worksheet (if screened)",
+        "formTag": "DA 5500 / DA 5501",
+        "plainWhat": "Height/weight screening and tape sheet (DA 5500 male / DA 5501 female) only required if you needed tape screening.",
+        "whereToGet": "DTMS / Training Room / First Sergeant",
+        "whoSigns": "Two tape-test officials & Commander/1SG review as applicable",
+        "validity": "Paired with current fitness test date",
+        "whatBoardLooksFor": "Within Army standard or properly exempted, with accurate math and signatures.",
+        "commonErrors": "Wrong form (5500 vs 5501), missing second official signature, or outdated tape sheet.",
+        "actionSummary": "Verify height/weight status with Training Room; pull signed 5500/5501 if needed."
+      },
+      {
+        "id": "medpros-flags",
+        "group": "Fitness & Medical",
+        "title": "MEDPROS / IMR & Flag Check",
+        "formTag": "Medical + S1 Flag Check",
+        "plainWhat": "Proof you are medically/dentally green (if MOI requires) plus confirming you have ZERO favorable-action flags in IPPS-A.",
+        "whereToGet": "MEDPROS / Aid Station (medical) · S1 (flag check)",
+        "whoSigns": "S1 / Commander verifies favorable action eligibility",
+        "validity": "Current (no overdue red items or active flags)",
+        "whatBoardLooksFor": "Green readiness and no Suspension of Favorable Personnel Actions (Flag) — an active flag halts promotion and board eligibility.",
+        "commonErrors": "Showing up overdue on dental/PHA or finding out at the last minute an old APFT/HT-WT/admin flag was never lifted in IPPS-A.",
+        "actionSummary": "Confirm green IMR status and ask S1 to verify zero active flags."
+      },
+      {
+        "id": "da-3595",
+        "group": "Training & Weapons",
+        "title": "Weapons Qualification Scorecard",
+        "formTag": "DA 3595 / DA 5790 / Range Card",
+        "plainWhat": "Your latest record marksmanship scorecard proving qualification on your primary assigned weapon.",
+        "whereToGet": "DTMS / Training Room / Master Marksmanship Trainer",
+        "whoSigns": "Range OIC / NCOIC & firer",
+        "validity": "Current (typically within 12 months / per MOI)",
+        "whatBoardLooksFor": "Correct primary weapon, current qualifying date, legible target score, and required signatures.",
+        "commonErrors": "Using an alternate weapon when MOI expects primary assigned weapon, expired date, or missing signature block.",
+        "actionSummary": "Get signed current range card for your primary weapon from DTMS."
+      },
+      {
+        "id": "da-1059",
+        "group": "Education & Awards",
+        "title": "Military Education Certificates",
+        "formTag": "DA 1059s / Certs / DL Hours",
+        "plainWhat": "Academic Evaluation Reports (DA 1059) for PME like BLC/ALC, resident course certificates, and correspondence/DL hours printout.",
+        "whereToGet": "iPERMS · ATRRS / Training Room · ALMS / Skillport transcript",
+        "whoSigns": "School Commandant / Course Instructor (already signed on originals)",
+        "validity": "Permanent record (verify uploaded to iPERMS)",
+        "whatBoardLooksFor": "Matches what is listed on your STP and backs up your PPW promotion points.",
+        "commonErrors": "Completed a course or DL hours but never turned the cert into S1 to update iPERMS and PPW.",
+        "actionSummary": "Pull DA 1059s/certs from iPERMS and export latest DL transcript."
+      },
+      {
+        "id": "civilian-ed",
+        "group": "Education & Awards",
+        "title": "Civilian Diploma / Transcripts",
+        "formTag": "Official / Sealed Transcripts",
+        "plainWhat": "High school diploma or college transcripts matching the credit hours listed on your STP and Promotion Point Worksheet.",
+        "whereToGet": "Education Center · Joint Services Transcript (JST) · School Registrar",
+        "whoSigns": "School Registrar / Education Center Counselor",
+        "validity": "Updated after every completed semester/degree",
+        "whatBoardLooksFor": "Total semester hours match your STP/PPW with legitimate documentation.",
+        "commonErrors": "Unofficial screenshot instead of official transcript, or credit hours on STP don’t match transcript total.",
+        "actionSummary": "Request official transcript or JST check through the Education Center."
+      },
+      {
+        "id": "da-638",
+        "group": "Education & Awards",
+        "title": "Awards & Orders",
+        "formTag": "DA 638 / Award Certificates",
+        "plainWhat": "Signed award recommendations/certificates (AAM, ARCOM, Good Conduct, badges) matching what you wear on your uniform.",
+        "whereToGet": "iPERMS & S1 Awards Clerk",
+        "whoSigns": "Approving Authority (Commander)",
+        "validity": "Permanent record (check both iPERMS + STP)",
+        "whatBoardLooksFor": "Every ribbon/badge on your chest appears on your STP and has backing orders in iPERMS.",
+        "commonErrors": "Wearing an award with no orders in iPERMS, or missing a recent award from your STP before the board.",
+        "actionSummary": "Cross-check every uniform ribbon/badge against iPERMS orders and STP."
+      }
+    ],
+    "whereToGetGuide": [
+      {
+        "system": "IPPS-A",
+        "gets": "Soldier Talent Profile (STP), Promotion Point Worksheet (PPW) visibility, PAR corrections.",
+        "note": "Access on a government computer / CAC-enabled browser. No CAC login inside this app."
+      },
+      {
+        "system": "iPERMS",
+        "gets": "Awards, DA 638s/orders, DA 1059s, NCOERs, and permanent signed documents.",
+        "note": "If a cert isn’t in iPERMS, it usually doesn’t count for points or board review."
+      },
+      {
+        "system": "DTMS / Training Room",
+        "gets": "Signed DA 705 fitness card, DA 5500/5501 tape sheet, DA 3595/range cards.",
+        "note": "Ask your Training Room NCO early — last-minute range pulls take time."
+      },
+      {
+        "system": "First-Line Leader",
+        "gets": "Monthly DA 4856 developmental counselings and event counselings.",
+        "note": "Review every signature block and Plan of Action date together."
+      },
+      {
+        "system": "S1 (HR)",
+        "gets": "Flag checks, PPW updates, uploading missing certs to iPERMS, STP fixes.",
+        "note": "Flags stop favorable actions including promotions — check at least 2 weeks out."
+      },
+      {
+        "system": "Education Center",
+        "gets": "Official college transcripts, JST evaluation, and tuition/DL guidance.",
+        "note": "Official transcripts take days or weeks to process — request early."
+      }
+    ],
+    "killers": [
+      "Outdated STP showing wrong awards, schools, duty position, or PT date.",
+      "Missing signatures or blank dates on DA 4856 counselings or DA 705.",
+      "Active admin/medical/PT flag you didn’t know about until board week.",
+      "Wearing a ribbon or badge on your uniform with no supporting order in iPERMS.",
+      "Expired weapons card or wrong weapon listed.",
+      "Sloppy binder order, torn sheet protectors, or coffee stains."
+    ],
+    "tabOrder": [
+      "Tab 1 — Bio Sheet & Sponsor Letter (if MOI requires)",
+      "Tab 2 — Current STP (freshly printed)",
+      "Tab 3 — Promotion Point Worksheet (DA 3355 / PPW)",
+      "Tab 4 — Fitness (DA 705) & Body Comp (DA 5500/5501 if screened)",
+      "Tab 5 — Weapons Qualification Scorecard",
+      "Tab 6 — Counselings (DA 4856, newest on top) & NCOERs if applicable",
+      "Tab 7 — Military & Civilian Education (DA 1059s, DL, Transcripts)",
+      "Tab 8 — Awards & Orders (matches uniform)",
+      "Tab 9 — MEDPROS / IMR (if required by MOI)"
+    ],
+    "timeline": [
+      {
+        "when": "30 days out",
+        "task": "Pull everything — fresh STP, iPERMS docs, DTMS cards, counselings, transcripts."
+      },
+      {
+        "when": "2 weeks out",
+        "task": "Fix errors — submit S1 updates, lift any flags, get missing signatures & certs."
+      },
+      {
+        "when": "1 week out",
+        "task": "Sponsor review — sit down with your sponsor to audit every tab and cross-check your uniform."
+      },
+      {
+        "when": "Day before",
+        "task": "Final polish — fresh sheet protectors, extra copy of STP/bio, binder packed by the door."
+      }
+    ]
+  },
+  "bioBuilder": {
+    "sampleSpcBio": {
+      "rank": "SPC",
+      "name": "Jordan Rivera",
+      "mos": "11B Infantryman",
+      "unit": "Alpha Company, 2nd Battalion, 14th Infantry Regiment",
+      "hometown": "El Paso, Texas",
+      "family": "Married with one young daughter",
+      "timeInService": "2 years, 8 months",
+      "assignments": "Ft. Drum, NY (current) with a 6-month rotational deployment",
+      "schoolsAwards": "Combat Lifesaver, Army Achievement Medal, Good Conduct Medal (pending)",
+      "currentDuty": "Rifleman and assistant team leader",
+      "accomplishments": "Coached two new Soldiers to qualify Expert on the M4 and raised squad ACFT scores by 18 points",
+      "shortTermGoal": "Earn my Sergeant stripes, complete BLC, and attend Air Assault School",
+      "longTermGoal": "Earn my associate degree in Emergency Management and remain a career NCO developing junior Soldiers",
+      "whyReady": "I already step up to teach, inspect, and take care of my team every day, and I am ready to carry that responsibility officially as an NCO"
+    }
+  },
+  "unitSong": {
+    "fortRileySong": {
+      "title": "1st Infantry Division — Big Red One Song",
+      "sourceNote": "Source: 1ID / Fort Riley in-processing standards (home.army.mil)",
+      "sourceUrl": "https://home.army.mil/riley/",
+      "lines": [
+        "Toast of the Army, Favorite Son!",
+        "Hail to the brave Big Red One!",
+        "Always the first to thirst for a fight.",
+        "No foe shall challenge our right to victory.",
+        "We take the field, a grand sight to see.",
+        "Pride of the Infantry.",
+        "Men of a great division,",
+        "Courage is our tradition,",
+        "Forward the Big Red One!"
+      ]
+    },
+    "armySong": {
+      "title": "The Army Song — Chorus",
+      "statusNote": "Chorus only (accuracy first). Verify full verses and singing cadence via army.mil or your 1SG.",
+      "sourceNote": "Source: Official Army Song standards (army.mil)",
+      "sourceUrl": "https://www.army.mil/",
+      "lines": [
+        "First to fight for the right,",
+        "And to build the Nation’s might,",
+        "And the Army goes rolling along!",
+        "Proud of all we have done,",
+        "Fighting till the battle’s won,",
+        "And the Army goes rolling along!",
+        "Then it’s Hi! Hi! Hey!",
+        "The Army’s on its way.",
+        "Count off the cadence loud and strong.",
+        "For where’er we go,",
+        "You will always know",
+        "That the Army goes rolling along!"
+      ]
+    }
+  },
+  "installations": [
+    {
+      "id": "fort-riley",
+      "name": "Fort Riley",
+      "unitHint": "1st Infantry Division (Big Red One)",
+      "officialUrl": "https://home.army.mil/riley/",
+      "lat": 39.1103,
+      "lng": -96.8147,
+      "hasVerifiedSong": true
+    },
+    {
+      "id": "fort-cavazos",
+      "name": "Fort Cavazos",
+      "unitHint": "III Armored Corps / Installation",
+      "officialUrl": "https://www.army.mil/",
+      "lat": 31.1349,
+      "lng": -97.7756,
+      "hasVerifiedSong": false
+    },
+    {
+      "id": "fort-liberty",
+      "name": "Fort Liberty",
+      "unitHint": "XVIII Airborne Corps / Installation",
+      "officialUrl": "https://www.army.mil/",
+      "lat": 35.139,
+      "lng": -79.006,
+      "hasVerifiedSong": false
+    },
+    {
+      "id": "fort-campbell",
+      "name": "Fort Campbell",
+      "unitHint": "101st Airborne Division (Air Assault)",
+      "officialUrl": "https://www.army.mil/",
+      "lat": 36.6634,
+      "lng": -87.4748,
+      "hasVerifiedSong": false
+    },
+    {
+      "id": "fort-stewart",
+      "name": "Fort Stewart",
+      "unitHint": "3rd Infantry Division",
+      "officialUrl": "https://www.army.mil/",
+      "lat": 31.8721,
+      "lng": -81.6109,
+      "hasVerifiedSong": false
+    },
+    {
+      "id": "fort-bliss",
+      "name": "Fort Bliss",
+      "unitHint": "1st Armored Division",
+      "officialUrl": "https://www.army.mil/",
+      "lat": 31.8129,
+      "lng": -106.4214,
+      "hasVerifiedSong": false
+    },
+    {
+      "id": "jblm",
+      "name": "Joint Base Lewis-McChord",
+      "unitHint": "I Corps / JBLM",
+      "officialUrl": "https://www.army.mil/",
+      "lat": 47.0983,
+      "lng": -122.5819,
+      "hasVerifiedSong": false
+    },
+    {
+      "id": "fort-drum",
+      "name": "Fort Drum",
+      "unitHint": "10th Mountain Division",
+      "officialUrl": "https://www.army.mil/",
+      "lat": 44.0419,
+      "lng": -75.7924,
+      "hasVerifiedSong": false
+    },
+    {
+      "id": "fort-carson",
+      "name": "Fort Carson",
+      "unitHint": "4th Infantry Division",
+      "officialUrl": "https://www.army.mil/",
+      "lat": 38.7375,
+      "lng": -104.7889,
+      "hasVerifiedSong": false
+    },
+    {
+      "id": "fort-johnson",
+      "name": "Fort Johnson",
+      "unitHint": "JRTC / Fort Johnson",
+      "officialUrl": "https://www.army.mil/",
+      "lat": 31.0537,
+      "lng": -93.2089,
+      "hasVerifiedSong": false
+    },
+    {
+      "id": "other",
+      "name": "Other",
+      "unitHint": "Custom unit or installation",
+      "officialUrl": "https://www.army.mil/",
+      "lat": null,
+      "lng": null,
+      "hasVerifiedSong": false
+    }
+  ],
+  "chainOfCommand": {
+    "slots": [
+      {
+        "id": "squad-leader",
+        "role": "Squad Leader",
+        "tier": "junior",
+        "helperTip": "Get from your squad / sponsor."
+      },
+      {
+        "id": "platoon-sergeant",
+        "role": "Platoon Sergeant",
+        "tier": "junior",
+        "helperTip": "Get from your platoon / sponsor."
+      },
+      {
+        "id": "platoon-leader",
+        "role": "Platoon Leader",
+        "tier": "junior",
+        "helperTip": "Get from your platoon / sponsor."
+      },
+      {
+        "id": "first-sergeant",
+        "role": "First Sergeant",
+        "tier": "junior",
+        "helperTip": "Confirm at company HQ / sponsor."
+      },
+      {
+        "id": "company-commander",
+        "role": "Company/Battery Commander",
+        "tier": "junior",
+        "helperTip": "Confirm at company HQ / sponsor."
+      },
+      {
+        "id": "battalion-csm",
+        "role": "Battalion CSM",
+        "tier": "unit",
+        "helperTip": "Verify on unit board / BN HQ wall."
+      },
+      {
+        "id": "battalion-commander",
+        "role": "Battalion Commander",
+        "tier": "unit",
+        "helperTip": "Verify on unit board / BN HQ wall."
+      },
+      {
+        "id": "brigade-csm",
+        "role": "Brigade CSM",
+        "tier": "unit",
+        "helperTip": "Verify on BDE HQ board or army.mil."
+      },
+      {
+        "id": "brigade-commander",
+        "role": "Brigade Commander",
+        "tier": "unit",
+        "helperTip": "Verify on BDE HQ board or army.mil."
+      },
+      {
+        "id": "division-csm",
+        "role": "Division CSM",
+        "tier": "senior",
+        "helperTip": "Tap to verify current leader."
+      },
+      {
+        "id": "division-cg",
+        "role": "Division Commanding General",
+        "tier": "senior",
+        "helperTip": "Tap to verify current leader."
+      },
+      {
+        "id": "corps-commander",
+        "role": "Corps Commander",
+        "tier": "senior",
+        "helperTip": "Tap to verify current leader."
+      },
+      {
+        "id": "forscom",
+        "role": "FORSCOM/Army Command",
+        "tier": "senior",
+        "helperTip": "Tap to verify current leader."
+      },
+      {
+        "id": "sma",
+        "role": "Sergeant Major of the Army",
+        "tier": "senior",
+        "helperTip": "Tap to verify current leader."
+      },
+      {
+        "id": "csa",
+        "role": "Chief of Staff of the Army",
+        "tier": "senior",
+        "helperTip": "Tap to verify current leader."
+      },
+      {
+        "id": "seca",
+        "role": "Secretary of the Army",
+        "tier": "senior",
+        "helperTip": "Tap to verify current leader."
+      },
+      {
+        "id": "secdef",
+        "role": "Secretary of Defense",
+        "tier": "senior",
+        "helperTip": "Tap to verify current leader."
+      },
+      {
+        "id": "vp",
+        "role": "Vice President",
+        "tier": "national",
+        "helperTip": "Tap to verify current leader."
+      },
+      {
+        "id": "potus",
+        "role": "President (Commander in Chief)",
+        "tier": "national",
+        "helperTip": "Tap to verify current leader."
+      }
+    ]
+  },
+  "currentEvents": {
+    "sampleCards": [
+      {
+        "id": "ce-army-readiness",
+        "headline": "Army Fitness & Readiness Standards Reminder (Sample)",
+        "date": "2026-12-10",
+        "sourceName": "army.mil (Sample format)",
+        "sourceUrl": "https://www.army.mil/",
+        "category": "Army",
+        "summary": "Boards often ask about current Army-wide readiness initiatives and how they affect unit training schedules. Replace this sample slot with the latest official army.mil update before board week.",
+        "sayIn20Seconds": "Sergeant Major, readiness remains the Army’s top priority. Soldiers stay prepared by maintaining physical fitness, completing required training, and verifying current standards on army.mil.",
+        "isSample": true
+      },
+      {
+        "id": "ce-installation-support",
+        "headline": "Installation Soldier & Family Support Programs (Sample)",
+        "date": "2026-12-12",
+        "sourceName": "Installation PAO (Sample format)",
+        "sourceUrl": "https://www.army.mil/",
+        "category": "Installation",
+        "summary": "Promotion boards frequently ask what new programs, training gates, or quality-of-life updates affect Soldiers on your post. Check your installation’s official homepage during board week.",
+        "sayIn20Seconds": "Sergeant Major, knowing post support programs lets me connect junior Soldiers to help early — from counseling and housing resources to health and education services.",
+        "isSample": true
+      },
+      {
+        "id": "ce-army-modernization",
+        "headline": "Equipment Modernization & Fielding Overview (Sample)",
+        "date": "2026-12-14",
+        "sourceName": "army.mil (Sample format)",
+        "sourceUrl": "https://www.army.mil/",
+        "category": "Army",
+        "summary": "Evergreen board topic covering how the Army updates weapons, communications, and protective gear to stay effective. Focus on facts about why training on fielded systems matters to Soldiers.",
+        "sayIn20Seconds": "Sergeant Major, modernization improves Soldier lethality and survivability, and our job at the squad level is keeping assigned equipment maintained and ready for inspection and field use.",
+        "isSample": true
+      },
+      {
+        "id": "ce-national-policy",
+        "headline": "Annual National Defense Priorities Summary (Sample)",
+        "date": "2026-12-15",
+        "sourceName": "Official DoD / Army Releases (Sample)",
+        "sourceUrl": "https://www.army.mil/",
+        "category": "National",
+        "summary": "Boards look for neutral, fact-based awareness of major defense funding and readiness priorities without personal opinion. Summarize the stated facts and how they connect to your duty.",
+        "sayIn20Seconds": "Sergeant Major, I stay informed on official defense priorities through army.mil so I can understand how higher-level decisions support training, readiness, and taking care of Soldiers.",
+        "isSample": true
+      },
+      {
+        "id": "ce-world-allies",
+        "headline": "Joint & Allied Training Exercises Worldwide (Sample)",
+        "date": "2026-12-17",
+        "sourceName": "army.mil Newsroom (Sample format)",
+        "sourceUrl": "https://www.army.mil/",
+        "category": "World",
+        "summary": "Multinational training rotations remain a frequent board question because they show how U.S. forces build interoperability with partners. Note the region, purpose, and Soldier takeaway neutrally.",
+        "sayIn20Seconds": "Sergeant Major, joint and allied exercises build readiness and teamwork with partner nations, ensuring units can communicate and operate together effectively whenever called upon.",
+        "isSample": true
+      }
+    ]
+  },
+  "sponsorBrief": {
+    "before": [
+      "Share the current unit MOI and highlight exact subjects, creeds, and uniform required.",
+      "Walk through the Board Packet at least 1 week out to catch missing or expired documents.",
+      "Run at least 2 realistic mock boards (knock, report, spoken questions, closing).",
+      "Perform a thorough uniform inspection 1–2 days early so tailoring/replacements have time.",
+      "Confirm junior leader names (squad/platoon/company) for Know Your Chain."
+    ],
+    "during": [
+      "Double-check Soldier’s uniform, lint, ID card, and posture outside the door.",
+      "Enter when called and introduce the Soldier clearly, accurately, and proudly.",
+      "Sit quietly off to the side with positive bearing — avoid mouthing answers.",
+      "Take discrete notes on missed questions or bearing feedback for debrief afterward."
+    ],
+    "after": [
+      "Debrief immediately in private: celebrate what went right before listing fixes.",
+      "Share concrete next steps whether Go (promotion points/paperwork) or No-Go (targeted re-study plan).",
+      "Follow through on any action items or regulation lookups the Soldier promised."
+    ],
+    "questions": [
+      "Can you send me the exact MOI for this board?",
+      "Which creed(s) and unit song will I need to recite?",
+      "Are there unit-specific topics or recent post events they usually ask about?",
+      "When can we do a full uniform inspection and 10-minute mock report?",
+      "Who should I confirm in my local chain of command before board day?",
+      "If I pass or don’t pass, what happens next and when will I hear results?"
+    ]
+  },
+  "sponsorPlaybook": {
+    "moiDisclaimer": "Sponsor procedure differs by unit/board — follow your MOI and board president's direction.",
+    "timeline": [
+      {
+        "when": "T-14 Days",
+        "title": "Packet audit + MOI subjects",
+        "summary": "Sit down early while S1 still has time to fix records and lift flags.",
+        "actions": [
+          "Pull the exact unit MOI and confirm required uniform, creeds, and unit songs.",
+          "Audit every tab against the STP and iPERMS — log discrepancies immediately.",
+          "Confirm zero active flags and check expiration dates on DA 705 and range cards."
+        ]
+      },
+      {
+        "when": "T-7 Days",
+        "title": "Mock board + uniform inspection",
+        "summary": "Test answers out loud and catch uniform gigs before tailoring cutoffs.",
+        "actions": [
+          "Run a full spoken mock board using the Mock Runner rubric.",
+          "Inspect OCP or AGSU head-to-toe and verify ribbons/badges match the STP.",
+          "Rehearse your 60–90 second sponsor introduction and verify accuracy."
+        ]
+      },
+      {
+        "when": "T-1 Day",
+        "title": "Packet by the door / lay out uniform",
+        "summary": "Remove morning friction so your Soldier walks in calm.",
+        "actions": [
+          "Confirm uniform is pressed, lint-rolled, and laid out head-to-toe.",
+          "Stage the clean tabbed packet, valid ID card, pen, and pocket notebook by the door.",
+          "Confirm board-day arrival time (15–30 min early) and reporting room."
+        ]
+      },
+      {
+        "when": "Board Day",
+        "title": "Arrival, reporting & advocacy",
+        "summary": "Be the calm, sharp anchor outside the door and inside the room.",
+        "actions": [
+          "Do one final 60-second check: lint, gig line, laces, collar, dog tags, ID card.",
+          "Knock, enter, report cleanly as sponsor, and introduce your Soldier with evidence.",
+          "Follow your MOI seating rule — stay seated quietly or depart after your intro."
+        ]
+      },
+      {
+        "when": "After Board",
+        "title": "Debrief, counseling & next steps",
+        "summary": "Pass or fail, your Soldier remembers how you showed up right after.",
+        "actions": [
+          "Move away from the doorway before talking; start with what went right.",
+          "Share specific feedback, counseling date, and clear next steps (Go or No-Go).",
+          "Thank the board appropriately later and close out any follow-up lookups."
+        ]
+      }
+    ],
+    "reportingSteps": [
+      {
+        "step": "1. Knock",
+        "detail": "Three crisp, firm knocks on the closed door. Stand straight and wait silently for \"Enter.\""
+      },
+      {
+        "step": "2. Enter & position",
+        "detail": "Move directly to the mark centered in front of the Board President. Halt squarely and hold bearing."
+      },
+      {
+        "step": "3. Report as sponsor",
+        "detail": "Salute if required by MOI and hold until returned. Deliver your report clearly without rushing.",
+        "script": "\"Sergeant Major, Sergeant [Name] reporting as sponsor for Specialist [Name].\""
+      },
+      {
+        "step": "4. Where to stand / when to sit",
+        "detail": "Remain at attention until told \"At ease\" or \"Take a seat.\" Stand slightly forward or beside the Soldier only if directed; sit only when instructed by the President."
+      },
+      {
+        "step": "5. Give introduction",
+        "detail": "Deliver your practiced 60–90 second intro (evidence + potential), then follow your MOI rule to remain seated or depart."
+      }
+    ],
+    "introCoaching": [
+      "Sell potential + concrete evidence (numbers, outcomes, leadership moments).",
+      "Zero exaggeration — never inflate bullets or claim achievements you cannot verify.",
+      "Don’t read the STP line-by-line; the board already has that paper in front of them.",
+      "End with confidence and eye contact toward the Board President."
+    ],
+    "doSay": [
+      "Measurable duty performance and moments the Soldier stepped up above grade.",
+      "Verified character examples showing trustworthiness, care for teammates, and resilience.",
+      "Clear confirmation that you inspected their packet and uniform.",
+      "Brief, honest answer if the President asks a direct factual question about the Soldier."
+    ],
+    "dontSay": [
+      "Don’t answer a board question for your Soldier or mouth hints from your seat.",
+      "Don’t argue scores, debate a board member, or challenge their tone during the board.",
+      "Don’t badmouth your chain of command, previous leaders, or unit culture.",
+      "Don’t promise reenlistment, schools, slots, or assignments you do not control.",
+      "Don’t read their entire STP aloud or apologize for minor gaps they can explain."
+    ],
+    "interjectGuide": [
+      {
+        "level": "GREEN",
+        "title": "Clear to speak",
+        "summary": "Expected, standard sponsor moments.",
+        "items": [
+          "When directly invited by the Board President or a member.",
+          "During your scheduled sponsor introduction.",
+          "When offering a pre-verified factual packet correction the President asks about."
+        ]
+      },
+      {
+        "level": "YELLOW",
+        "title": "Pause, rise respectfully & ask first",
+        "summary": "Use rarely and professionally — always address the President.",
+        "items": [
+          "A clear factual error exists in the packet or official record being cited.",
+          "Your Soldier genuinely misunderstood a question strictly because of wording.",
+          "A clear process or MOI rule issue affects fairness (ask to clarify calmly)."
+        ],
+        "script": "\"Sergeant Major, may I clarify one fact in the packet?\""
+      },
+      {
+        "level": "RED",
+        "title": "Never interject",
+        "summary": "Crossing these lines hurts both you and your Soldier.",
+        "items": [
+          "Never answer a question for your Soldier or feed them keywords.",
+          "Never argue with a board member or interrupt scoring/deliberation.",
+          "Never react visibly (sighs, eye rolls, head shakes) to scores or tough questions."
+        ]
+      }
+    ],
+    "dismissalSteps": [
+      {
+        "title": "Wait for formal dismissal",
+        "detail": "Do not start packing up or shifting your chair until the President dismisses you and/or your Soldier."
+      },
+      {
+        "title": "Stand & thank the panel",
+        "detail": "Stand crisply at attention. Thank the President and board members briefly and respectfully."
+      },
+      {
+        "title": "Exit facing / route",
+        "detail": "Execute the required facing movement and exit smartly along the straight route shown in the seating diagram — keep bearing until the door closes."
+      },
+      {
+        "title": "Wait outside — don’t hover",
+        "detail": "Step clear of the doorway to the designated waiting area. Never hover or listen at the door during deliberation."
+      },
+      {
+        "title": "Debrief your Soldier",
+        "detail": "Give honest private feedback (wins first, then fixes), schedule counseling, and walk through next steps whether pass (Go) or fail (No-Go)."
+      },
+      {
+        "title": "Thank the board later",
+        "detail": "Follow up appropriately after the board closes (short respectful thank-you to the President/panel NCOs if customary in your unit)."
+      }
+    ]
+  },
+  "situationalFramework": {
+    "steps": [
+      {
+        "num": 1,
+        "title": "Recognize the issue",
+        "desc": "Name what is happening calmly without jumping to conclusions."
+      },
+      {
+        "num": 2,
+        "title": "Ensure safety",
+        "desc": "Protect everyone involved immediately — life, health, and dignity first."
+      },
+      {
+        "num": 3,
+        "title": "Notify the chain of command",
+        "desc": "Inform your immediate leader/1SG promptly (respecting confidentiality rules where applicable)."
+      },
+      {
+        "num": 4,
+        "title": "Refer to the right resource",
+        "desc": "Connect the Soldier with trained professionals (SHARP, EO, Behavioral Health, medical, chaplain)."
+      },
+      {
+        "num": 5,
+        "title": "Follow up & document",
+        "desc": "Check in on the Soldier and record required facts properly."
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "sit-sharp",
+        "topic": "SHARP",
+        "sensitive": true,
+        "prompt": "A Soldier in your squad confides they experienced unwanted sexual behavior and asks you to keep it between the two of you. How do you respond?",
+        "stepGuidance": [
+          "Recognize: potential SHARP issue requiring care and confidentiality.",
+          "Safety: ensure the Soldier is immediately safe and offer medical/support options.",
+          "Notify / Reporting nuance: explain honestly that as a leader in their chain you are typically a mandatory reporter (unrestricted) — connect them with a SARC/VA/chaplain BEFORE details if they want confidential restricted options.",
+          "Refer: connect them to SHARP office (verify local contact) and Military Crisis Line (988, press 1) if in distress.",
+          "Follow up: respect privacy, avoid gossip, check on their safety, and document only as required by policy."
+        ],
+        "modelSummary": "Listen supportively, ensure immediate safety, be honest about restricted vs unrestricted reporting limits so they can speak to a confidential SARC/VA/chaplain if desired, notify chain per mandatory-reporter rules, and follow up discreetly."
+      },
+      {
+        "id": "sit-suicide",
+        "topic": "Suicide Risk",
+        "sensitive": true,
+        "prompt": "A teammate sends a late-night message saying they feel hopeless and everyone would be better off without them. What do you do?",
+        "stepGuidance": [
+          "Recognize: treat this immediately as a potential suicide-risk emergency.",
+          "Safety: never leave the Soldier alone; remove immediate hazards if safe to do so; call/text 988, press 1 (Military Crisis Line) or emergency services immediately.",
+          "Notify: alert your chain of command / Staff Duty right away.",
+          "Refer: stay with them until handed off to trained Behavioral Health, chaplain, or medical professionals.",
+          "Follow up: continue checking in with genuine care afterward and protect their dignity."
+        ],
+        "modelSummary": "Never leave them alone. Stay calm, ensure safety, get help immediately via 988 (press 1) or emergency services, notify the chain of command right away, stay through the handoff, and follow up afterward."
+      },
+      {
+        "id": "sit-eo",
+        "topic": "EO",
+        "prompt": "You overhear repeated offensive jokes targeting a Soldier’s background during motor pool work. How do you handle it?",
+        "stepGuidance": [
+          "Recognize: potential Equal Opportunity / disrespectful climate issue.",
+          "Safety: stop the behavior immediately on the spot — professional standards apply to everyone.",
+          "Notify: inform your platoon sergeant / chain of command as appropriate.",
+          "Refer: remind Soldiers of EO policy and connect affected Soldier to the EO Leader/Advisor if needed.",
+          "Follow up: document the incident accurately and monitor the unit climate afterward."
+        ],
+        "modelSummary": "Step in calmly right away to stop the conduct, reinforce Army Values, notify the chain of command, offer EO resources without retaliation, and follow up to keep the team respectful."
+      },
+      {
+        "id": "sit-alcohol",
+        "topic": "Alcohol Incident",
+        "prompt": "A young Soldier shows up to weekend formation smelling strongly of alcohol and slurring words. Walk through your steps.",
+        "stepGuidance": [
+          "Recognize: possible on-duty impairment / alcohol incident.",
+          "Safety: remove them from driving, weapons, or hazardous equipment immediately; arrange safe transport/medical check if needed.",
+          "Notify: report promptly to your First Sergeant / Commander per unit policy.",
+          "Refer: connect them to medical evaluation if sick and ASAP / Behavioral Health resources if needed.",
+          "Follow up: document objective facts (no guessing), support counseling/recovery plan, and check in next duty day."
+        ],
+        "modelSummary": "Ensure immediate physical safety first (no driving/equipment), notify the chain of command, arrange medical care if needed, refer to ASAP/support resources, and document objective facts."
+      },
+      {
+        "id": "sit-mandatory",
+        "topic": "Mandatory Reporting",
+        "sensitive": true,
+        "prompt": "A board member asks: \"What is the general difference between Restricted and Unrestricted reporting, and why does your role matter?\"",
+        "stepGuidance": [
+          "Recognize: reporting choice protects victims while ensuring safety.",
+          "Safety: safety and medical/advocacy care remain available under both options.",
+          "Chain of command: Unrestricted notifies command and triggers investigation; Restricted stays confidential to authorized personnel (like SARC, VA, chaplain, medical — verify with your SHARP office).",
+          "Refer: direct Soldiers wishing confidential reporting to the SHARP office before disclosing details to supervisors.",
+          "Follow up: stay supportive, prevent retaliation, and verify current policy with your SHARP office."
+        ],
+        "modelSummary": "In general terms, Unrestricted reporting notifies command and opens an investigation; Restricted reporting allows confidential care through authorized offices (SARC/VA/medical/chaplain). Verify exact mandatory-reporter specifics with your SHARP office."
+      }
+    ]
+  },
+  "dontKnowDrill": {
+    "questions": [
+      {
+        "id": "dk-1",
+        "question": "What exact appendix and table number lists every outdated Cold War-era badge transition cutoff?",
+        "whereToLookHint": "AR 670-1 / DA PAM 670-1 on Army Publishing Directorate (armypubs.army.mil)",
+        "strongRecovery": "Sergeant Major, I do not know the exact appendix and table number off the top of my head. I will look it up in the current AR 670-1 and DA PAM 670-1 on armypubs.army.mil, confirm with my sponsor or 1SG, and follow up with you after the board.",
+        "weakRecovery": "Uh, I think it’s maybe Appendix C, Table 4? I’m pretty sure that sounds right.",
+        "whyDifferenceMatters": "Guessing invites follow-up traps and signals you might invent facts for your Soldiers. Owning what you don’t know + citing the exact source builds trust."
+      },
+      {
+        "id": "dk-2",
+        "question": "Recite the exact paragraph number governing a rare foreign decoration wear exception you have never seen.",
+        "whereToLookHint": "AR 600-8-22 (Military Awards) and your S1 / Awards clerk",
+        "strongRecovery": "First Sergeant, I do not know that specific paragraph number right now. Rather than guess, I would verify it in AR 600-8-22 and check with S1 before giving any Soldier guidance, and I will report back to the board with the correct answer.",
+        "weakRecovery": "I wasn’t told to study foreign awards on my MOI, so I don’t know.",
+        "whyDifferenceMatters": "Blaming the MOI sounds defensive. Stay respectful, name the publication and S1, and offer a follow-up."
+      },
+      {
+        "id": "dk-3",
+        "question": "How many exact days does a specific niche administrative waiver take at Corps level under your unit’s unpublished SOP?",
+        "whereToLookHint": "Unit SOP, S1, and chain of command",
+        "strongRecovery": "Master Sergeant, I don’t know that exact Corps-level timeline. I would check our unit SOP, verify with S1 and my chain of command, and follow up with the exact timeframe once I confirm it.",
+        "weakRecovery": "Probably like two weeks, usually everything takes two weeks.",
+        "whyDifferenceMatters": "Vague guesses hurt credibility. Naming the unit SOP and chain of command shows you know how to get real answers."
+      },
+      {
+        "id": "dk-4",
+        "question": "What was the exact date and casualty figure of a lesser-known skirmish not tied to your unit lineage?",
+        "whereToLookHint": "Official Army Center of Military History or unit history publications",
+        "strongRecovery": "Sergeant Major, I do not know that exact date and figure. I would research it through official Army history sources, confirm the facts accurately, and get back to you after the board.",
+        "weakRecovery": "Um... sorry, I totally blanked. I’m bad at dates.",
+        "whyDifferenceMatters": "Never apologize excessively or put yourself down. Hold posture, state it plainly, and move smoothly to how you’ll find out."
+      },
+      {
+        "id": "dk-5",
+        "question": "What is the exact updated promotion cutoff score for an MOS completely outside your career field this month?",
+        "whereToLookHint": "Current monthly HRC / IPPS-A cutoff list and S1",
+        "strongRecovery": "First Sergeant, I do not know that MOS’s current cutoff score. I would check the latest official Army cutoff report through S1 or IPPS-A rather than rely on third-party sites, and I will follow up with the verified number.",
+        "weakRecovery": "Oh I saw on some website last month it was like 420 or something.",
+        "whyDifferenceMatters": "Third-party promotion sites are often outdated or wrong. Pointing to official HRC/IPPS-A/S1 shows mature NCO judgment."
+      },
+      {
+        "id": "dk-6",
+        "question": "Explain the technical torque spec on an internal aircraft sub-assembly outside your MOS.",
+        "whereToLookHint": "Applicable Technical Manual (TM) and qualified maintenance leadership",
+        "strongRecovery": "Sergeant Major, I do not know that torque specification. I would never guess on a technical spec — I would pull the applicable Technical Manual and confirm with a qualified maintainer or my NCOIC before acting, then follow up.",
+        "weakRecovery": "Just tighten it really good until it stops moving.",
+        "whyDifferenceMatters": "Safety matters. Refusing to guess and citing the TM protects Soldiers and equipment."
+      }
+    ]
+  },
+  "afterBoard": {
+    "pass": [
+      {
+        "title": "Pinning & promotion next steps",
+        "desc": "Confirm official results through your chain of command and S1 — ask about expected promotion date and pinning ceremony details."
+      },
+      {
+        "title": "Points & records paperwork",
+        "desc": "Keep your STP/records up to date, verify awards/training points in official systems (IPPS-A), and save copies of certificates."
+      },
+      {
+        "title": "Thank your sponsor & board",
+        "desc": "Thank your sponsor genuinely for their time, plus any NCOs who quizzed you or inspected your uniform."
+      },
+      {
+        "title": "What’s next as a leader",
+        "desc": "Start preparing to sponsor the next junior Soldier — share your MOI notes, packet lessons, and encouragement."
+      }
+    ],
+    "fail": [
+      {
+        "title": "Take a breath — this is normal",
+        "desc": "Not getting recommended on the first try does not define you. Many respected senior NCOs failed a board early and grew stronger from it."
+      },
+      {
+        "title": "Get specific feedback & counseling",
+        "desc": "Ask your sponsor and chain of command for exact areas to sharpen (knowledge, oral expression, packet, or bearing) during counseling."
+      },
+      {
+        "title": "Build a targeted re-study plan",
+        "desc": "Focus directly on the 2–3 weakest subjects using the MOI Plan Builder — don’t waste time restarting from zero."
+      },
+      {
+        "title": "Confirm reappearance timing",
+        "desc": "When you can reappear depends on local policy and your unit MOI — verify the exact date with your 1SG / chain of command."
+      }
+    ]
+  },
+  "resourceCards": {
+    "cards": [
+      {
+        "id": "res-sharp",
+        "name": "SHARP (Sexual Harassment / Assault Response & Prevention)",
+        "whatTheyDo": "Provides confidential advocacy, reporting options, crisis support, and prevention training.",
+        "whenToUse": "Any concern involving sexual harassment, assault, or retaliation — or when you need confidential options before speaking to command.",
+        "crisisBanner": "988, press 1 — Military Crisis Line (Call or text 24/7, free & confidential)",
+        "extraNote": "Verify Restricted vs Unrestricted reporting options with your local SHARP office."
+      },
+      {
+        "id": "res-eo",
+        "name": "EO (Equal Opportunity)",
+        "whatTheyDo": "Supports fair treatment, addresses discrimination or harassment concerns, and advises leaders on unit climate.",
+        "whenToUse": "When experiencing or witnessing unfair treatment or offensive conduct based on protected categories."
+      },
+      {
+        "id": "res-ig",
+        "name": "IG (Inspector General)",
+        "whatTheyDo": "Confidential, impartial office that reviews policy violations, fairness concerns, and systemic issues.",
+        "whenToUse": "When normal chain-of-command channels haven’t resolved a valid policy or fairness issue, or you need neutral guidance."
+      },
+      {
+        "id": "res-tds",
+        "name": "TDS (Trial Defense Services)",
+        "whatTheyDo": "Provides independent legal advice and defense representation for eligible Soldiers.",
+        "whenToUse": "If facing UCMJ/administrative actions, Article 15 rights advice, or needing confidential legal counsel."
+      },
+      {
+        "id": "res-acs",
+        "name": "ACS (Army Community Service)",
+        "whatTheyDo": "Offers family readiness, financial counseling, relocation help, and Soldier support programs.",
+        "whenToUse": "For budgeting help, PCS transitions, family emergencies, or connecting young Soldiers to post support early."
+      },
+      {
+        "id": "res-ed",
+        "name": "Education Center",
+        "whatTheyDo": "Assists with tuition assistance, college transcripts, CLEP/DSST testing, and credentialing paths.",
+        "whenToUse": "When earning civilian education points, planning degree goals, or guiding Soldiers toward career credentials."
+      }
+    ]
+  }
+}

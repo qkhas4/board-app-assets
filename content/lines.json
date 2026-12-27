@@ -1,0 +1,1207 @@
+{
+  "introLine": "Let's pass your board. New to this — or ready for questions?",
+  "creeds": {
+    "soldiers": {
+      "id": "soldiers",
+      "title": "Soldier's Creed",
+      "subtitle": "Warrior Ethos & core Soldier commitment",
+      "exactText": "I am an American Soldier. I am a warrior and a member of a team. I serve the people of the United States and live the Army Values. I will always place the mission first. I will never accept defeat. I will never quit. I will never leave a fallen comrade. I am disciplined, physically and mentally tough, trained and proficient in my warrior tasks and drills. I always maintain my arms, my equipment and myself. I am an expert and I am a professional. I stand ready to deploy, engage, and destroy the enemies of the United States of America in close combat. I am a guardian of freedom and the American way of life. I am an American Soldier.",
+      "lines": [
+        "I am an American Soldier.",
+        "I am a warrior and a member of a team.",
+        "I serve the people of the United States and live the Army Values.",
+        "I will always place the mission first.",
+        "I will never accept defeat.",
+        "I will never quit.",
+        "I will never leave a fallen comrade.",
+        "I am disciplined, physically and mentally tough, trained and proficient in my warrior tasks and drills.",
+        "I always maintain my arms, my equipment and myself.",
+        "I am an expert and I am a professional.",
+        "I stand ready to deploy, engage, and destroy the enemies of the United States of America in close combat.",
+        "I am a guardian of freedom and the American way of life.",
+        "I am an American Soldier."
+      ]
+    },
+    "nco": {
+      "id": "nco",
+      "title": "NCO Creed",
+      "subtitle": "The Backbone of the Army · 3-paragraph standard",
+      "exactText": "No one is more professional than I. I am a noncommissioned officer, a leader of Soldiers. As a noncommissioned officer, I realize that I am a member of a time-honored corps, which is known as 'The Backbone of the Army.' I am proud of the Corps of noncommissioned officers and will at all times conduct myself so as to bring credit upon the Corps, the military service and my country regardless of the situation in which I find myself. I will not use my grade or position to attain pleasure, profit, or personal safety. Competence is my watchword. My two basic responsibilities will always be uppermost in my mind — accomplishment of my mission and the welfare of my Soldiers. I will strive to remain technically and tactically proficient. I am aware of my role as a noncommissioned officer. I will fulfill my responsibilities inherent in that role. All Soldiers are entitled to outstanding leadership; I will provide that leadership. I know my Soldiers and I will always place their needs above my own. I will communicate consistently with my Soldiers and never leave them uninformed. I will be fair and impartial when recommending both rewards and punishment. Officers of my unit will have maximum time to accomplish their duties; they will not have to accomplish mine. I will earn their respect and confidence as well as that of my Soldiers. I will be loyal to those with whom I serve; seniors, peers, and subordinates alike. I will exercise initiative by taking appropriate action in the absence of orders. I will not compromise my integrity, nor my moral courage. I will not forget, nor will I allow my comrades to forget that we are professionals, noncommissioned officers, leaders!",
+      "lines": [
+        "No one is more professional than I.",
+        "I am a noncommissioned officer, a leader of Soldiers.",
+        "As a noncommissioned officer, I realize that I am a member of a time-honored corps, which is known as 'The Backbone of the Army.'",
+        "I am proud of the Corps of noncommissioned officers and will at all times conduct myself so as to bring credit upon the Corps, the military service and my country regardless of the situation in which I find myself.",
+        "I will not use my grade or position to attain pleasure, profit, or personal safety.",
+        "Competence is my watchword.",
+        "My two basic responsibilities will always be uppermost in my mind — accomplishment of my mission and the welfare of my Soldiers.",
+        "I will strive to remain technically and tactically proficient.",
+        "I am aware of my role as a noncommissioned officer.",
+        "I will fulfill my responsibilities inherent in that role.",
+        "All Soldiers are entitled to outstanding leadership; I will provide that leadership.",
+        "I know my Soldiers and I will always place their needs above my own.",
+        "I will communicate consistently with my Soldiers and never leave them uninformed.",
+        "I will be fair and impartial when recommending both rewards and punishment.",
+        "Officers of my unit will have maximum time to accomplish their duties; they will not have to accomplish mine.",
+        "I will earn their respect and confidence as well as that of my Soldiers.",
+        "I will be loyal to those with whom I serve; seniors, peers, and subordinates alike.",
+        "I will exercise initiative by taking appropriate action in the absence of orders.",
+        "I will not compromise my integrity, nor my moral courage.",
+        "I will not forget, nor will I allow my comrades to forget that we are professionals, noncommissioned officers, leaders!"
+      ]
+    }
+  },
+  "rawCreeds": {
+    "soldiers": "I am an American Soldier. I am a warrior and a member of a team. I serve the people of the United States and live the Army Values. I will always place the mission first. I will never accept defeat. I will never quit. I will never leave a fallen comrade. I am disciplined, physically and mentally tough, trained and proficient in my warrior tasks and drills. I always maintain my arms, my equipment and myself. I am an expert and I am a professional. I stand ready to deploy, engage, and destroy the enemies of the United States of America in close combat. I am a guardian of freedom and the American way of life. I am an American Soldier.",
+    "nco": "No one is more professional than I. I am a noncommissioned officer, a leader of Soldiers. As a noncommissioned officer, I realize that I am a member of a time-honored corps, which is known as 'The Backbone of the Army.' I am proud of the Corps of noncommissioned officers and will at all times conduct myself so as to bring credit upon the Corps, the military service and my country regardless of the situation in which I find myself. I will not use my grade or position to attain pleasure, profit, or personal safety. Competence is my watchword. My two basic responsibilities will always be uppermost in my mind — accomplishment of my mission and the welfare of my Soldiers. I will strive to remain technically and tactically proficient. I am aware of my role as a noncommissioned officer. I will fulfill my responsibilities inherent in that role. All Soldiers are entitled to outstanding leadership; I will provide that leadership. I know my Soldiers and I will always place their needs above my own. I will communicate consistently with my Soldiers and never leave them uninformed. I will be fair and impartial when recommending both rewards and punishment. Officers of my unit will have maximum time to accomplish their duties; they will not have to accomplish mine. I will earn their respect and confidence as well as that of my Soldiers. I will be loyal to those with whom I serve; seniors, peers, and subordinates alike. I will exercise initiative by taking appropriate action in the absence of orders. I will not compromise my integrity, nor my moral courage. I will not forget, nor will I allow my comrades to forget that we are professionals, noncommissioned officers, leaders!"
+  },
+  "armyValues": [
+    {
+      "letter": "L",
+      "value": "Loyalty",
+      "plainMeaning": "Bear true faith and allegiance to the Constitution, the Army, your unit, and fellow Soldiers.",
+      "example": "Backing up your team and upholding standards even when no one is watching."
+    },
+    {
+      "letter": "D",
+      "value": "Duty",
+      "plainMeaning": "Fulfill your obligations — do what needs to be done on time and to standard.",
+      "example": "Completing inspections, counselings, or PMCS properly the first time."
+    },
+    {
+      "letter": "R",
+      "value": "Respect",
+      "plainMeaning": "Treat people as they should be treated — with dignity and fairness.",
+      "example": "Listening to junior Soldiers and giving constructive corrections in private."
+    },
+    {
+      "letter": "S",
+      "value": "Selfless Service",
+      "plainMeaning": "Put the welfare of the nation, the Army, and your subordinates before your own.",
+      "example": "Ensuring your Soldiers eat, square away gear, and get squared before you rest."
+    },
+    {
+      "letter": "H",
+      "value": "Honor",
+      "plainMeaning": "Live up to all the Army Values every day — on and off duty.",
+      "example": "Doing the right thing when taking a shortcut would be easier."
+    },
+    {
+      "letter": "I",
+      "value": "Integrity",
+      "plainMeaning": "Do what is right, legally and morally, and own up to mistakes immediately.",
+      "example": "Reporting an accurate count or admitting an error instead of covering it up."
+    },
+    {
+      "letter": "P",
+      "value": "Personal Courage",
+      "plainMeaning": "Face fear, danger, or adversity — both physical and moral.",
+      "example": "Speaking up when a plan is unsafe or standing by an unpopular right decision."
+    }
+  ],
+  "armySongText": "March along, sing our song, with the Army of the free.\nCount the brave, count the true, who have fought to victory.\nWe're the Army and proud of our name!\nWe're the Army and proudly proclaim:\n\nFirst to fight for the right,\nAnd to build the Nation's might,\nAnd The Army Goes Rolling Along.\nProud of all we have done,\nFighting till the battle's won,\nAnd the Army Goes Rolling Along.\n\nThen it's hi! hi! hey!\nThe Army's on its way.\nCount off the cadence loud and strong;\nFor where'er we go,\nYou will always know\nThat The Army Goes Rolling Along.",
+  "banterIntensityMeta": {
+    "professional": {
+      "label": "Professional",
+      "shortDesc": "Direct encouragement & correction only"
+    },
+    "board-room": {
+      "label": "Board Room",
+      "shortDesc": "Playful boardroom banter + coaching"
+    },
+    "drill": {
+      "label": "Drill Mode",
+      "shortDesc": "Spicier roasts, still clean & respectful"
+    }
+  },
+  "banterLines": {
+    "sensitive-topic": {
+      "professional": [
+        {
+          "line": "Good judgment takes priority on this topic. Lead with policy, care for the Soldier, and escalate through the right channels.",
+          "cue": "Coaching: state the immediate safety step, the reporting option, and who to contact."
+        },
+        {
+          "line": "Topics like this deserve calm leadership and zero guesswork. Make sure you point Soldiers to real help.",
+          "cue": "Coaching: keep your tone steady, protect privacy, and never discourage seeking help."
+        },
+        {
+          "line": "Solid composure addressing a serious scenario. Stay grounded in Army resources and chain of command.",
+          "cue": "Coaching: verify the official reference and keep the Soldier’s well-being first."
+        }
+      ],
+      "board-room": [],
+      "drill": []
+    },
+    "safety-soften": {
+      "professional": [
+        {
+          "line": "Shake off the last one. Every Soldier misses reps before they hit their stride — let’s rebuild from the core point.",
+          "cue": "Reset: read the model answer once, then say the first sentence back in your own words."
+        },
+        {
+          "line": "You’re putting in the work, and that’s how confidence gets built. Slow down and nail one key point at a time.",
+          "cue": "Reset: pick two anchor words from the answer below and build around them."
+        },
+        {
+          "line": "No stress on a rough round. Real boards reward recovery and steady breathing as much as recall.",
+          "cue": "Reset: answer, reason, quick example. Give it one calm rep."
+        }
+      ],
+      "board-room": [],
+      "drill": []
+    },
+    "dont-know-recovery": {
+      "professional": [
+        {
+          "line": "Good composure owning what you don’t know off hand. Boards respect honesty over bluffing.",
+          "cue": "Coaching: keep that pattern — honest gap, exact regulation to check, and follow-up time."
+        },
+        {
+          "line": "Calm recovery beats a wild guess every day of the week. That builds trust with a panel.",
+          "cue": "Coaching: lock in the reference name and commit to reporting back promptly."
+        },
+        {
+          "line": "Held your bearing under pressure. Naming where you’ll verify the standard is the right move.",
+          "cue": "Coaching: say it in one crisp sentence, no extra apologies."
+        }
+      ],
+      "board-room": [],
+      "drill": []
+    },
+    "too-short": {
+      "professional": [
+        {
+          "line": "That response was brief. Promotion boards look for a complete, structured answer with the regulation context.",
+          "cue": "Coaching: expand to 30–60 seconds — state the answer, the why, and one example."
+        },
+        {
+          "line": "Good start, just short on detail. Give the panel enough substance to score your knowledge.",
+          "cue": "Coaching: aim for answer, supporting points, and a quick closing line."
+        },
+        {
+          "line": "Too concise for a board setting. Take a beat and flesh out the core doctrine.",
+          "cue": "Coaching: hit the key terms below and tie them to daily Soldier standards."
+        }
+      ],
+      "board-room": [
+        {
+          "line": "That's it? The board wants meat, not a snack.",
+          "cue": "Reset: give the answer, the reason, and one quick example. Run it back."
+        },
+        {
+          "line": "Whoa, slow down — you answered that faster than chow line closes.",
+          "cue": "Coaching: breathe, then build a solid 30–60 second response."
+        },
+        {
+          "line": "You barely sat down and you already finished talking.",
+          "cue": "Reset: answer, key regulation point, and how you apply it on the ground."
+        },
+        {
+          "line": "That sounded like a headline without the story underneath.",
+          "cue": "Coaching: add two doctrinal points so the board can actually grade you."
+        }
+      ],
+      "drill": [
+        {
+          "line": "Did you leave the rest of that answer back at the barracks?",
+          "cue": "Reset: answer, reason, example. Full 30–60 seconds — go again."
+        },
+        {
+          "line": "One drive-by sentence ain’t passing this board, Soldier.",
+          "cue": "Coaching: stand on the key points and back them up with the standard."
+        },
+        {
+          "line": "You blinked and handed us crumbs. Where’s the regulation behind it?",
+          "cue": "Reset: state the standard, explain why it matters, finish strong."
+        }
+      ]
+    },
+    "too-long": {
+      "professional": [
+        {
+          "line": "That ran over 90 seconds. Keep answers tight and focused so you stay inside the panel’s pace.",
+          "cue": "Coaching: lead with the bottom line up front, then stop once you hit the key points."
+        },
+        {
+          "line": "You covered plenty of ground, just took too long getting there. Trim the extra lap.",
+          "cue": "Coaching: target 30–60 seconds — answer, two supporting points, close."
+        },
+        {
+          "line": "Good effort, but length hurt clarity. Shorter and sharper scores higher.",
+          "cue": "Coaching: cut repeating sentences and finish with “That concludes my answer.”"
+        }
+      ],
+      "board-room": [
+        {
+          "line": "Land the plane, Soldier. We’re circling the airfield.",
+          "cue": "Coaching: bottom line up front, hit the key points, and wrap inside 60 seconds."
+        },
+        {
+          "line": "I packed a lunch halfway through that answer.",
+          "cue": "Reset: say the core answer in the first sentence, then trim the detour."
+        },
+        {
+          "line": "You answered the question, then took a scenic road trip around it.",
+          "cue": "Coaching: state it, support it, stop talking."
+        }
+      ],
+      "drill": [
+        {
+          "line": "Land the plane, Soldier — fuel light came on two minutes ago.",
+          "cue": "Reset: 30 to 60 seconds flat. Lead with the answer, cut the fluff."
+        },
+        {
+          "line": "That answer had three endings and still kept driving.",
+          "cue": "Coaching: hit your key points once and close crisp."
+        },
+        {
+          "line": "We asked for the time, not how to build the whole watch.",
+          "cue": "Reset: bottom line first, two facts, done."
+        }
+      ]
+    },
+    "high-fillers": {
+      "professional": [
+        {
+          "line": "You used {fillerLabel} {count} times. Replacing fillers with short silent pauses makes you sound far more confident.",
+          "cue": "Coaching: pause silently for one beat instead of saying “um” or “like.”"
+        },
+        {
+          "line": "Noticeable filler habit — {count} {fillerWord} on that rep. A brief pause reads as composed, not hesitant.",
+          "cue": "Coaching: slow down 10% and close your mouth between thoughts."
+        },
+        {
+          "line": "Solid try, just clean up the {count} fillers ({fillerLabel}). Every pause you own boosts bearing.",
+          "cue": "Coaching: run the same answer again aiming to cut that count in half."
+        }
+      ],
+      "board-room": [
+        {
+          "line": "You said '{fillerLabel}' {count} times. Are you answering my question or beatboxing?",
+          "cue": "Reset: close your mouth for one silent beat instead of filling the air."
+        },
+        {
+          "line": "Counted {count} '{fillerLabel}'s on that rep — the board doesn’t grade rhythm sections.",
+          "cue": "Coaching: pause, pick the exact word, then speak clean."
+        },
+        {
+          "line": "That was {count} fillers deep, Soldier. Take a breath — silence beats '{fillerLabel}' every time.",
+          "cue": "Reset: slow down slightly and cut those fillers in half on the next try."
+        },
+        {
+          "line": "My pen nearly ran dry tallying '{fillerLabel}' — {count} times!",
+          "cue": "Coaching: short pause, crisp point, move to the next phrase."
+        }
+      ],
+      "drill": [
+        {
+          "line": "You dropped '{fillerLabel}' {count} times. Stop tap-dancing around the point and spit it out!",
+          "cue": "Reset: take one silent beat before each sentence. Cut the noise."
+        },
+        {
+          "line": "'{fillerLabel}' {count} times? Sounds like a stalled truck trying to turn over.",
+          "cue": "Coaching: think first, pause quiet, deliver the standard crisp."
+        },
+        {
+          "line": "We heard {count} '{fillerLabel}'s and lost count after halftime. Tighten it up!",
+          "cue": "Reset: answer, reason, example — zero filler words. Run it back."
+        }
+      ]
+    },
+    "long-pause": {
+      "professional": [
+        {
+          "line": "There were noticeable long pauses on that answer. It’s fine to pause briefly to organize your thoughts, then commit.",
+          "cue": "Coaching: take two quiet seconds before starting, then speak at a steady pace."
+        },
+        {
+          "line": "Your pacing slowed down with extended gaps. Practice delivering the first sentence right after thinking.",
+          "cue": "Coaching: memorize the opening anchor words for this regulation topic."
+        },
+        {
+          "line": "Good effort working through it — aim to keep momentum between your main points.",
+          "cue": "Coaching: chain your ideas with simple structure: answer, reason, example."
+        }
+      ],
+      "board-room": [
+        {
+          "line": "That pause was so long I checked my watch twice. Need water? Now think, then answer.",
+          "cue": "Coaching: take one crisp breath up front, then move steadily through your points."
+        },
+        {
+          "line": "We thought the radio went out during that gap. Stay locked in and keep rolling.",
+          "cue": "Reset: outline two points in your head, then deliver them back-to-back."
+        },
+        {
+          "line": "I almost called a recess while you parked between sentences.",
+          "cue": "Coaching: lock in the opening phrase so your momentum never stalls."
+        }
+      ],
+      "drill": [
+        {
+          "line": "That pause was so long I aged a rank waiting on you. Think fast, commit, and fire!",
+          "cue": "Reset: two-second prep, then speak steady — don’t freeze mid-answer."
+        },
+        {
+          "line": "Echo check! Thought we lost comms in the middle of that sentence.",
+          "cue": "Coaching: know your opening anchor words cold so you stay on tempo."
+        },
+        {
+          "line": "Don’t park in the middle of the road, Soldier. Pick your lane and drive!",
+          "cue": "Reset: answer, support, close — keep moving forward."
+        }
+      ]
+    },
+    "repeated-words": {
+      "professional": [
+        {
+          "line": "You repeated “{repeatedWord}” a few times in a row while restarting. Take one calm breath and start the sentence clean.",
+          "cue": "Coaching: stop for one second, reset your thought, and deliver the line once."
+        },
+        {
+          "line": "Caught a quick restart on “{repeatedWord}.” Slowing your start keeps phrasing smooth.",
+          "cue": "Coaching: pause silently before speaking so your words arrive ahead of your pace."
+        },
+        {
+          "line": "When a sentence gets tangled, pause and restart once cleanly instead of repeating the word.",
+          "cue": "Coaching: breathe, picture the next key term, and say it steady."
+        }
+      ],
+      "board-room": [
+        {
+          "line": "Careful — you looped “{repeatedWord}” like a scratched track. Reset and hit it clean once.",
+          "cue": "Reset: stop, inhale for one beat, then start that sentence fresh."
+        },
+        {
+          "line": "“{repeatedWord}” heard you the first time! Pause a second and let the next thought catch up.",
+          "cue": "Coaching: calm restart beats rushing the line."
+        },
+        {
+          "line": "Little wheel-spin on “{repeatedWord}” there. Take a beat and roll straight into your point.",
+          "cue": "Reset: think the phrase once, speak it once, move on."
+        }
+      ],
+      "drill": [
+        {
+          "line": "Stuck in neutral on “{repeatedWord}” — clutch in, shift up, and say the sentence clean!",
+          "cue": "Reset: one silent beat, fresh start, full confidence."
+        },
+        {
+          "line": "Don’t bounce off the rev limiter on “{repeatedWord}.” Reset your breath and drive through.",
+          "cue": "Coaching: pause, pick the key point, deliver it crisp."
+        },
+        {
+          "line": "You said “{repeatedWord}” three times trying to launch. Breathe and own the restart.",
+          "cue": "Reset: slow down 10%, clean opening line, go again."
+        }
+      ]
+    },
+    "score-elite": {
+      "professional": [
+        {
+          "line": "Strong board-ready answer. Clear recall, accurate points, and steady bearing.",
+          "cue": "Coaching: keep this standard consistent under timed panel pressure."
+        },
+        {
+          "line": "Well executed. You hit the core doctrine cleanly and delivered it with poise.",
+          "cue": "Coaching: move straight to a weaker deck to lock in the same score there."
+        },
+        {
+          "line": "That meets the standard with room to spare. Maintain that pace and structure.",
+          "cue": "Coaching: note what worked here and mirror that format on situational questions."
+        }
+      ],
+      "board-room": [
+        {
+          "line": "Now THAT is how you answer a board.",
+          "cue": "Coaching: lock that cadence in — next time do it cold with zero warm-up."
+        },
+        {
+          "line": "Sounded like stripes already. Don’t get comfortable.",
+          "cue": "Coaching: repeat this energy on your weakest category next."
+        },
+        {
+          "line": "Crisp, sharp, and right on the regulation. You woke up the panel.",
+          "cue": "Coaching: keep trimming any extra words so it stays razor-clean."
+        },
+        {
+          "line": "Outstanding rep — that would turn heads in front of the Sergeant Major.",
+          "cue": "Coaching: stay disciplined on pacing and keep drilling."
+        }
+      ],
+      "drill": [
+        {
+          "line": "BOOM! Finally somebody brought their brain to the board. Good rep!",
+          "cue": "Coaching: don’t let it go to your head — do it again on a harder card."
+        },
+        {
+          "line": "Now you’re cooking with gas! That sounded like an NCO answering.",
+          "cue": "Coaching: hold that exact bearing on the next tough question."
+        },
+        {
+          "line": "Locked on target, zero mercy. That’s the standard right there.",
+          "cue": "Coaching: stay hungry — keep your weak decks moving to green."
+        }
+      ]
+    },
+    "score-solid": {
+      "professional": [
+        {
+          "line": "Solid answer — you’re in Go range. Adding {missedLabel} will push it to top tier.",
+          "cue": "Coaching: review the missed key points below and layer them into one more rep."
+        },
+        {
+          "line": "Good foundation and clear direction. Tighten the missing detail to lock it down.",
+          "cue": "Coaching: hit the exact regulation terms to remove any doubt."
+        },
+        {
+          "line": "Respectable rep. One quick pass over {missedLabel} takes this from good to sharp.",
+          "cue": "Coaching: keep your structure and add the missing anchor point."
+        }
+      ],
+      "board-room": [
+        {
+          "line": "Solid hit — mostly on target, just left {missedLabel} sitting on the table.",
+          "cue": "Coaching: tack on the missed detail below and you’re money."
+        },
+        {
+          "line": "Good rep, Soldier. Don’t stop at “good enough” when you’re one point from crushing it.",
+          "cue": "Coaching: grab {missedLabel} and run it once more sharp."
+        },
+        {
+          "line": "You earned a nod from the panel — tighten {missedLabel} to make them write down “Go” twice.",
+          "cue": "Coaching: weave the missed key term into your second sentence."
+        }
+      ],
+      "drill": [
+        {
+          "line": "Halfway proud of you — solid work, now go pick up {missedLabel} before I lose my smile!",
+          "cue": "Coaching: one sharp rep with the missing point puts this to bed."
+        },
+        {
+          "line": "You’re knocking on the door, Soldier. Kick it all the way open with {missedLabel}.",
+          "cue": "Coaching: tighten the gaps below and own every keyword."
+        },
+        {
+          "line": "Respectable bark, just missing a little bite on {missedLabel}. Finish strong.",
+          "cue": "Coaching: add the missing doctrine point and close clean."
+        }
+      ]
+    },
+    "score-weak": {
+      "professional": [
+        {
+          "line": "You missed {missedLabel} on that round. Review the model answer carefully before trying again.",
+          "cue": "Reset: read the key points aloud once, then deliver answer, reason, and example."
+        },
+        {
+          "line": "Partial credit only — the core regulation detail was thin. Tightening {missedLabel} fixes it.",
+          "cue": "Reset: pull the two main anchor words from the model answer and rebuild."
+        },
+        {
+          "line": "Not quite Go standard yet. Use the summary below to fill in the exact gaps.",
+          "cue": "Reset: keep it simple — state the rule directly, then explain why it applies."
+        }
+      ],
+      "board-room": [
+        {
+          "line": "That answer wandered off, got lost, and asked for directions.",
+          "cue": "Reset: answer, reason, example. Go again."
+        },
+        {
+          "line": "You danced around the point without ever shaking its hand — missed {missedLabel}.",
+          "cue": "Reset: read the key points below, then hit them head-on."
+        },
+        {
+          "line": "Half the answer showed up; the other half slept through first formation.",
+          "cue": "Reset: lead with the rule, back it with {missedLabel}, wrap clean."
+        },
+        {
+          "line": "That swung near the target — now let’s actually hit the paper.",
+          "cue": "Reset: pick two key terms below and build your next rep around them."
+        }
+      ],
+      "drill": [
+        {
+          "line": "That answer wandered off the map without a compass or a battle buddy!",
+          "cue": "Reset: answer, reason, example — lock onto the key points and go again."
+        },
+        {
+          "line": "You threw soup at the wall hoping some of it stuck. Missing {missedLabel}!",
+          "cue": "Reset: read the regulation summary once, then hit the standard straight."
+        },
+        {
+          "line": "Close only counts in horseshoes, Soldier. Tighten up {missedLabel} and fire again!",
+          "cue": "Reset: bottom line first, exact keywords, zero wandering."
+        }
+      ]
+    },
+    "score-low": {
+      "professional": [
+        {
+          "line": "Tough question — don’t sweat it. Use the model answer below to lock in the basics first.",
+          "cue": "Reset: read the key points out loud once, then try one simple sentence back."
+        },
+        {
+          "line": "Good rep getting it on the board. Now build it back up from the core rule.",
+          "cue": "Reset: answer, reason, example — take it one step at a time."
+        },
+        {
+          "line": "Missing a question in practice is how you avoid missing it in front of the panel.",
+          "cue": "Reset: pick two keywords below and run it back calmly."
+        }
+      ],
+      "board-room": [
+        {
+          "line": "Okay, that one got away from us. Good thing you’re finding the gaps here instead of board day.",
+          "cue": "Reset: read the key points below, take a breath, and give it one fresh rep."
+        },
+        {
+          "line": "Rough swing — shake it off. Every Soldier builds their deck one miss at a time.",
+          "cue": "Reset: grab the first two anchor points and build your sentence around them."
+        },
+        {
+          "line": "Not there yet, and that’s totally fixable. Let’s anchor the core answer first.",
+          "cue": "Reset: read the model summary once, then say the gist in your own words."
+        }
+      ],
+      "drill": [
+        {
+          "line": "Alright, hit the reset button — that one stays in the practice room. Let’s rebuild it right.",
+          "cue": "Reset: read the key points below aloud, then answer plain and direct."
+        },
+        {
+          "line": "Tough round, zero panic. Pick the dust off and attack the core regulation.",
+          "cue": "Reset: answer, reason, example — run it back when you’re ready."
+        },
+        {
+          "line": "We find weak spots now so you walk into that boardroom bulletproof.",
+          "cue": "Reset: study the missed terms below and knock out one steady retry."
+        }
+      ]
+    }
+  },
+  "uniformBanter": {
+    "fixLines": {
+      "belt": {
+        "professional": [
+          "Belt buckle is off-center. Center it before entering the boardroom.",
+          "Re-check the belt buckle alignment and make sure excess strap is neatly secured."
+        ],
+        "board-room": [
+          "That belt buckle is off-center, Soldier. The board will see it before you sit down.",
+          "Belt’s leaning left like a bad compass reading. Center it and lock the excess down."
+        ],
+        "drill": [
+          "That belt buckle is drifting off target! Square it dead center before the panel eats it alive.",
+          "Frayed belt, crooked buckle? Fix it now — first impression happens at the door!"
+        ]
+      },
+      "dog-tags": {
+        "professional": [
+          "Verify your ID tags are worn properly beneath the shirt and current.",
+          "ID tags should stay tucked under the shirt — confirm before heading to the board."
+        ],
+        "board-room": [
+          "Missing or peeking dog tags? That’s an easy gig to dodge — get them squared under the shirt.",
+          "Board checks the little things. Dog tags stay on and tucked out of sight."
+        ],
+        "drill": [
+          "No excuses on dog tags, Soldier! Get them under that shirt and squared away right now.",
+          "Check those dog tags before someone checks your neck line at the board!"
+        ]
+      },
+      "tapes": {
+        "professional": [
+          "Check insignia, tape, or ribbon placement against current AR 670-1 / DA PAM 670-1 and your sponsor.",
+          "Verify symmetry, spelling, and award order with your sponsor / S1 before board day."
+        ],
+        "board-room": [
+          "Crooked tape or badge order sticks out from across the room. Level it up right now.",
+          "The panel reads your chest before your bio. Double-check alignment and precedence."
+        ],
+        "drill": [
+          "That chest patch is flying crooked! Level it and verify order with your sponsor now.",
+          "Nameplate or badge off a hair? Tighten it up — standards don’t grade on a curve!"
+        ]
+      },
+      "boots": {
+        "professional": [
+          "Clean and polish footwear thoroughly, and verify neat blousing or trouser break.",
+          "Check toe caps, heel edges, and laces before reporting in."
+        ],
+        "board-room": [
+          "Those boots look like they skipped Sunday cleanup. Brush them sharp and tuck the laces.",
+          "Board eyes travel all the way to the floor. Clean edges and even blousing win easy points."
+        ],
+        "drill": [
+          "Laces flopping and scuffs glowing? Hit those boots and make them board-ready!",
+          "Don’t walk into that room with dusty footwear — square away those heels right now!"
+        ]
+      },
+      "gig-line": {
+        "professional": [
+          "Re-align the shirt front, belt buckle, and fly along a straight vertical line.",
+          "Stand tall and smooth the tie or shirt tuck so everything sits centered."
+        ],
+        "board-room": [
+          "That gig line took a detour between the collar and the buckle. Tug it straight.",
+          "Three points, one line — shirt, buckle, fly. Fix the drift right now."
+        ],
+        "drill": [
+          "Your gig line’s zigzagging like a field march! Lock it dead straight before you knock.",
+          "Re-tuck, center the buckle, straighten the tie — make that front look razor-cut!"
+        ]
+      },
+      "lint": {
+        "professional": [
+          "Remove stray threads and lint from shoulders, pockets, and cuffs.",
+          "Clip loose threads closely and do a quick pass with a lint roller."
+        ],
+        "board-room": [
+          "Loose threads waving at the panel like signal flags. Clip them close and roll the fuzz.",
+          "Grab a lint roller — your shoulders picked up half the barracks."
+        ],
+        "drill": [
+          "Irish pennants everywhere! Snip those loose threads before the Sergeant Major spots them.",
+          "Roll that fuzz off front AND back — zero excuses for stray lint!"
+        ]
+      },
+      "haircut": {
+        "professional": [
+          "Touch up neckline, sideburns, or shave to stay within current AR 670-1 grooming standards.",
+          "Verify grooming in bright light before departing."
+        ],
+        "board-room": [
+          "Fresh eyes catch rough edges fast. Clean up the hairline or shave before you walk in.",
+          "Tighten the neckline — sharp grooming makes the whole uniform pop."
+        ],
+        "drill": [
+          "Touch up those edges, Soldier! Sharp grooming sets the tone the second the door opens.",
+          "Check that shave and neckline in real light — leave nothing for the panel to circle!"
+        ]
+      },
+      "generic": {
+        "professional": [
+          "Fix this item now and re-verify before stepping into the boardroom.",
+          "Good catch during self-inspection — square this away now so it’s one less gig tomorrow."
+        ],
+        "board-room": [
+          "Good thing you caught that now instead of the president catching it in thirty seconds.",
+          "Easy fix right now, big headache later. Square it up and tap Pass."
+        ],
+        "drill": [
+          "No free gigs on board day! Fix that item right now and move down the line.",
+          "Catch it here, fix it fast, walk in bulletproof!"
+        ]
+      }
+    },
+    "allPassLines": {
+      "professional": [
+        "Every item checked looks board-ready. Confirm final details with your sponsor and report in calmly.",
+        "Clean inspection. Stay composed, keep your packet handy, and own your opening report."
+      ],
+      "board-room": [
+        "Now THAT is a uniform. Walk in like you own the room.",
+        "Head to toe spotless. You just took one huge worry off your shoulders."
+      ],
+      "drill": [
+        "Now THAT is a uniform. Walk in like you own the room!",
+        "Locked, sharp, and inspection-ready. Keep that bearing through the door!"
+      ]
+    }
+  },
+  "spriteLines": {
+    "generated": "2026-12-24",
+    "format": "audio sprite per character, play segment start-end seconds",
+    "sprites": {
+      "ds-steel": {
+        "file": "sprites/ds-steel.mp3",
+        "bytes": 495855,
+        "segments": [
+          {
+            "line_id": "intro",
+            "start": 0,
+            "end": 7.137,
+            "text": "Soldier! Eyes on me. Report like you mean it, sit up straight, and sound off. This board does not grade mumbling."
+          },
+          {
+            "line_id": "leadin",
+            "start": 7.487,
+            "end": 14.471,
+            "text": "Question coming at you. Sixty seconds. Regulation, steps, follow through. Give me leadership, not a story. Begin."
+          },
+          {
+            "line_id": "praise",
+            "start": 14.821,
+            "end": 23.177,
+            "text": "Outstanding! Now that sounded like stripes already. Clear, confident, squared away. Do not get comfortable, the next one is coming."
+          },
+          {
+            "line_id": "push",
+            "start": 23.527,
+            "end": 31.236,
+            "text": "Solid answer, Soldier. Now sharpen it. Give me the regulation and the first step faster, like a leader who has done this before."
+          },
+          {
+            "line_id": "roast",
+            "start": 31.586,
+            "end": 39.904,
+            "text": "Hold on. That answer wandered off, got lost, and asked for directions. Plant your feet, start over, and drive straight to the point."
+          },
+          {
+            "line_id": "filler",
+            "start": 40.254,
+            "end": 48.381,
+            "text": "Easy on the ums, Soldier. Every filler word steals your confidence. Pause, breathe, then finish the thought clean."
+          },
+          {
+            "line_id": "pause",
+            "start": 48.731,
+            "end": 55.716,
+            "text": "That pause was long enough to check my watch. Need water? Take a breath, think, then answer with your chest."
+          },
+          {
+            "line_id": "closing",
+            "start": 56.066,
+            "end": 61.755,
+            "text": "Board adjourned, Soldier. Head high, uniform straight, go earn those stripes. Dismissed."
+          }
+        ]
+      },
+      "csm-boulder": {
+        "file": "sprites/csm-boulder.mp3",
+        "bytes": 560175,
+        "segments": [
+          {
+            "line_id": "intro",
+            "start": 0,
+            "end": 7.4,
+            "text": "Soldier, report to the board. Take your seat. We have reviewed your packet, and this panel is ready to hear from you."
+          },
+          {
+            "line_id": "leadin",
+            "start": 7.75,
+            "end": 16.31,
+            "text": "Next question. Take a breath, organize your answer, and address the panel with confidence. You have sixty seconds."
+          },
+          {
+            "line_id": "praise",
+            "start": 16.66,
+            "end": 26.74,
+            "text": "Excellent answer. Clear, confident, and grounded in the standard. That is exactly what this panel wants to hear from a future noncommissioned officer."
+          },
+          {
+            "line_id": "push",
+            "start": 27.09,
+            "end": 35.69,
+            "text": "Good answer. Now take it one level deeper. Tell the panel how you would lead soldiers through it, not just what the book says."
+          },
+          {
+            "line_id": "roast",
+            "start": 36.04,
+            "end": 44.12,
+            "text": "That answer lacked structure, Soldier. Slow down, state your first step, then walk the panel through your actions in order."
+          },
+          {
+            "line_id": "filler",
+            "start": 44.47,
+            "end": 53.31,
+            "text": "Watch the filler words. They distract from a good answer. A short pause sounds far more confident than a string of ums."
+          },
+          {
+            "line_id": "pause",
+            "start": 53.66,
+            "end": 62.42,
+            "text": "Take your time, but do not let the silence run the room. Breathe, gather your thoughts, and continue with purpose."
+          },
+          {
+            "line_id": "closing",
+            "start": 62.77,
+            "end": 69.81,
+            "text": "That concludes your board. Thank you for your preparation and professionalism. You are dismissed, Soldier."
+          }
+        ]
+      },
+      "ds-sawyer": {
+        "file": "sprites/ds-sawyer.mp3",
+        "bytes": 494511,
+        "segments": [
+          {
+            "line_id": "intro",
+            "start": 0,
+            "end": 7.199,
+            "text": "Well, well, well. Look who just walked into my board room. Sit down, sit up straight, and sound off like you mean it."
+          },
+          {
+            "line_id": "leadin",
+            "start": 7.549,
+            "end": 16.229,
+            "text": "Question one, and I want fire in your voice. Sixty seconds. No grocery lists, no guessing. Give me the standard and the steps. Go!"
+          },
+          {
+            "line_id": "praise",
+            "start": 16.579,
+            "end": 24.741,
+            "text": "There it is! That is the answer of a noncommissioned officer. Loud, clear, and squared away. Keep that energy rolling, Soldier."
+          },
+          {
+            "line_id": "push",
+            "start": 25.091,
+            "end": 32.549,
+            "text": "Not bad, not bad. But this board wants great, not good enough. Tighten it up and hit me with the regulation first."
+          },
+          {
+            "line_id": "roast",
+            "start": 32.899,
+            "end": 40.283,
+            "text": "You call that an answer? I have heard better briefings from a broken radio. Take a breath and run it back like a leader."
+          },
+          {
+            "line_id": "filler",
+            "start": 40.633,
+            "end": 48.351,
+            "text": "Easy with the ums, Soldier. Are you answering my question or beatboxing? Pause, breathe, then finish clean."
+          },
+          {
+            "line_id": "pause",
+            "start": 48.701,
+            "end": 55.64,
+            "text": "That pause was so long I checked my watch twice. Sip of water, deep breath, now think and answer. Move!"
+          },
+          {
+            "line_id": "closing",
+            "start": 55.99,
+            "end": 61.597,
+            "text": "Board is done, Soldier. Walk out tall, thank the panel, and go earn those stripes. Dismissed!"
+          }
+        ]
+      },
+      "1sg-rook": {
+        "file": "sprites/1sg-rook.mp3",
+        "bytes": 515823,
+        "segments": [
+          {
+            "line_id": "intro",
+            "start": 0,
+            "end": 7.974,
+            "text": "Take your seat, Soldier. Back straight, eyes on the panel. We are here to see standards, not excuses. Report when you are ready."
+          },
+          {
+            "line_id": "leadin",
+            "start": 8.324,
+            "end": 16.298,
+            "text": "Listen carefully. I want your first move, who you notify, and how you follow up. Step by step. Sixty seconds. Begin."
+          },
+          {
+            "line_id": "praise",
+            "start": 16.648,
+            "end": 25.204,
+            "text": "That was squared away. You identified the problem, acted fast, and followed through. That is first sergeant material right there."
+          },
+          {
+            "line_id": "push",
+            "start": 25.554,
+            "end": 33.489,
+            "text": "Decent answer. Now fix the weak spot. Your follow through was thin. Tell me exactly how you check that it got done."
+          },
+          {
+            "line_id": "roast",
+            "start": 33.839,
+            "end": 43.095,
+            "text": "Stop. That answer had no order and no ownership. Regulation first, action second, follow up third. Run it again, correctly."
+          },
+          {
+            "line_id": "filler",
+            "start": 43.445,
+            "end": 50.059,
+            "text": "Those filler words are chewing up your credibility. Cut them out. Short pause, strong sentence, move on."
+          },
+          {
+            "line_id": "pause",
+            "start": 50.409,
+            "end": 57.529,
+            "text": "Long pause, Soldier. The panel is waiting. Breathe, pick your first step, and commit to the answer."
+          },
+          {
+            "line_id": "closing",
+            "start": 57.879,
+            "end": 64.26,
+            "text": "That is all from this panel. Stand tall, thank the board, and take the feedback like a leader. Dismissed."
+          }
+        ]
+      },
+      "ds-flint": {
+        "file": "sprites/ds-flint.mp3",
+        "bytes": 482991,
+        "segments": [
+          {
+            "line_id": "intro",
+            "start": 0,
+            "end": 6.814,
+            "text": "Eyes front! Back straight! There you go. Report fast, sit sharp, and stay locked in. We move with a purpose in here."
+          },
+          {
+            "line_id": "leadin",
+            "start": 7.164,
+            "end": 14.305,
+            "text": "Rapid fire. Thirty seconds to think, sixty to answer. First step, standard, follow through. No drifting. Sound off!"
+          },
+          {
+            "line_id": "praise",
+            "start": 14.655,
+            "end": 22.451,
+            "text": "Yes! Fast, sharp, and right on target. That is how you attack a board question. Stay hungry, next one is loaded."
+          },
+          {
+            "line_id": "push",
+            "start": 22.801,
+            "end": 30.488,
+            "text": "Good speed, now add precision. Same energy, cleaner steps. Hit the regulation, then the action. Again, sharper."
+          },
+          {
+            "line_id": "roast",
+            "start": 30.838,
+            "end": 37.761,
+            "text": "Whoa, whoa. That answer spun out in the first turn. Slow your roll, pick a lane, and drive the answer straight."
+          },
+          {
+            "line_id": "filler",
+            "start": 38.111,
+            "end": 46.016,
+            "text": "Um, um, um. Soldier, that is not a drum solo. Cut the filler, trust your prep, and speak in clean sentences."
+          },
+          {
+            "line_id": "pause",
+            "start": 46.366,
+            "end": 54.126,
+            "text": "Clock is ticking and you went quiet. Breathe, reset, first step out loud. Silence does not earn points in here."
+          },
+          {
+            "line_id": "closing",
+            "start": 54.476,
+            "end": 60.162,
+            "text": "Done and dusted. Stand, thank the panel, exit sharp. Go get those stripes, Soldier. Dismissed!"
+          }
+        ]
+      },
+      "csm-voss": {
+        "file": "sprites/csm-voss.mp3",
+        "bytes": 572847,
+        "segments": [
+          {
+            "line_id": "intro",
+            "start": 0,
+            "end": 8.725,
+            "text": "Soldier, report. Good. Take your seat, look at the panel, and compose yourself. We are here to assess your readiness to lead."
+          },
+          {
+            "line_id": "leadin",
+            "start": 9.075,
+            "end": 17.404,
+            "text": "Next question. Answer clearly and directly, cite the standard where you can, and close with your follow through. Sixty seconds."
+          },
+          {
+            "line_id": "praise",
+            "start": 17.754,
+            "end": 26.994,
+            "text": "Now that is how you answer a board. Clear, confident, and credible. If you perform like that, this panel has an easy decision."
+          },
+          {
+            "line_id": "push",
+            "start": 27.344,
+            "end": 34.723,
+            "text": "Strong start. Now strengthen the finish. Tell us how you would ensure the standard is met after you give the order."
+          },
+          {
+            "line_id": "roast",
+            "start": 35.073,
+            "end": 44.55,
+            "text": "That answer was vague, Soldier, and this panel does not promote vague. Be specific. First step, responsible leader, timeline."
+          },
+          {
+            "line_id": "filler",
+            "start": 44.9,
+            "end": 53.744,
+            "text": "The filler words are undermining you. Replace them with a brief pause. Confidence is quiet, precise, and deliberate."
+          },
+          {
+            "line_id": "pause",
+            "start": 54.094,
+            "end": 63.334,
+            "text": "You paused for a long time. That is acceptable once. Breathe, collect yourself, and continue. The panel is still listening."
+          },
+          {
+            "line_id": "closing",
+            "start": 63.684,
+            "end": 71.38,
+            "text": "Your board is complete. Thank the panel, maintain your bearing, and depart with professionalism. You are dismissed."
+          }
+        ]
+      },
+      "1sg-hart": {
+        "file": "sprites/1sg-hart.mp3",
+        "bytes": 508911,
+        "segments": [
+          {
+            "line_id": "intro",
+            "start": 0,
+            "end": 8.205,
+            "text": "Alright, Soldier, listen up. Report, take your seat, and look this panel in the eye. No sugarcoating in here. We want the real answer."
+          },
+          {
+            "line_id": "leadin",
+            "start": 8.555,
+            "end": 16.645,
+            "text": "Scenario. Safety first, then leadership. Walk me through your first move, your notifications, and your follow up. Sixty seconds. Go."
+          },
+          {
+            "line_id": "praise",
+            "start": 16.995,
+            "end": 24.816,
+            "text": "That is exactly right. You protected your soldiers, notified the right people, and followed through. That is leadership under pressure."
+          },
+          {
+            "line_id": "push",
+            "start": 25.166,
+            "end": 32.14,
+            "text": "Good instincts. Now make it airtight. Who exactly do you call, what do you document, and when do you check back?"
+          },
+          {
+            "line_id": "roast",
+            "start": 32.49,
+            "end": 40.657,
+            "text": "That plan has holes big enough to drive a truck through. Start with safety, then the chain, then documentation. Again, in order."
+          },
+          {
+            "line_id": "filler",
+            "start": 41.007,
+            "end": 48.827,
+            "text": "Cut the ums, Soldier. In a real incident, clear words save time. Pause if you must, then speak with authority."
+          },
+          {
+            "line_id": "pause",
+            "start": 49.177,
+            "end": 56.344,
+            "text": "That silence got heavy. Take a breath, picture the scene, and give me your first action. Do not freeze on my board."
+          },
+          {
+            "line_id": "closing",
+            "start": 56.694,
+            "end": 63.399,
+            "text": "Board complete. Stand tall, thank the panel, and carry that feedback back to your formation. Dismissed, Soldier."
+          }
+        ]
+      },
+      "ds-mercer": {
+        "file": "sprites/ds-mercer.mp3",
+        "bytes": 512367,
+        "segments": [
+          {
+            "line_id": "intro",
+            "start": 0,
+            "end": 8.948,
+            "text": "Well, look at you. Reported like you mean it. Good. Keep that energy, because this board eats mumblers for breakfast. Sit up and sound off."
+          },
+          {
+            "line_id": "leadin",
+            "start": 9.298,
+            "end": 18.321,
+            "text": "Question time. Why should this panel trust you with soldiers? Not feelings, Soldier. Record, standards, leadership. Sixty seconds. Convince me!"
+          },
+          {
+            "line_id": "praise",
+            "start": 18.671,
+            "end": 26.049,
+            "text": "Yes! That is the fire I am talking about. Confident, clear, and all heart with a standard behind it. Keep rolling!"
+          },
+          {
+            "line_id": "push",
+            "start": 26.399,
+            "end": 33.104,
+            "text": "Love the energy. Now back it with specifics. Give me the regulation, the steps, and how you follow through. Sharper!"
+          },
+          {
+            "line_id": "roast",
+            "start": 33.454,
+            "end": 40.346,
+            "text": "Oh, that answer took the scenic route and never arrived. Cut the fluff, hit the standard, and land the plane, Soldier."
+          },
+          {
+            "line_id": "filler",
+            "start": 40.696,
+            "end": 48.971,
+            "text": "Um is not a leadership word. Drop it. Breathe, smile with your eyes, and deliver the next sentence clean and strong."
+          },
+          {
+            "line_id": "pause",
+            "start": 49.321,
+            "end": 56.812,
+            "text": "That pause had its own zip code. Sip of water, deep breath, shoulders back. Now answer like you own the room."
+          },
+          {
+            "line_id": "closing",
+            "start": 57.162,
+            "end": 63.829,
+            "text": "That is a wrap. Thank the panel, walk out tall, and go show your unit what ready looks like. Dismissed!"
+          }
+        ]
+      },
+      "sgm-cross": {
+        "file": "sprites/sgm-cross.mp3",
+        "bytes": 528111,
+        "segments": [
+          {
+            "line_id": "intro",
+            "start": 0,
+            "end": 8.013,
+            "text": "Sit. Eyes on me. Report to the board with bearing, Soldier. Standards are not suggestions in this room, and neither is preparation."
+          },
+          {
+            "line_id": "leadin",
+            "start": 8.363,
+            "end": 18.301,
+            "text": "Scenario, and listen carefully because I will not repeat myself. Safety, notification, documentation, follow up. In that order. Begin."
+          },
+          {
+            "line_id": "praise",
+            "start": 18.651,
+            "end": 26.476,
+            "text": "Precise. Disciplined. Correct. That answer met the standard and then some. This panel notices soldiers who prepare like that."
+          },
+          {
+            "line_id": "push",
+            "start": 26.826,
+            "end": 35.103,
+            "text": "Acceptable, but acceptable is not the goal. Tighten your timeline and name the exact leader you notify. Precision wins boards."
+          },
+          {
+            "line_id": "roast",
+            "start": 35.453,
+            "end": 43.202,
+            "text": "That answer missed the standard by a mile. No order, no ownership, no follow up. Reset and give me the correct sequence."
+          },
+          {
+            "line_id": "filler",
+            "start": 43.552,
+            "end": 51.113,
+            "text": "Filler words signal uncertainty. Eliminate them. A measured pause followed by a direct sentence commands far more respect."
+          },
+          {
+            "line_id": "pause",
+            "start": 51.463,
+            "end": 58.872,
+            "text": "Your pause ran long, Soldier. Composure is good, paralysis is not. Breathe once, then deliver your first step."
+          },
+          {
+            "line_id": "closing",
+            "start": 59.222,
+            "end": 65.802,
+            "text": "Board concluded. Rise, thank the panel, and exit with the same bearing you reported with. You are dismissed."
+          }
+        ]
+      }
+    }
+  }
+}
